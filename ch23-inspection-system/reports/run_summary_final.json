@@ -1,0 +1,66 @@
+{
+  "points": 3,
+  "method": "best record per point across supp4-runall and supp5-runall (supp5 was SIGTERM-killed during POINT-C local OCR initialisation; see FACTS). No further model runs were made after the 2026-12-07 09:39 Colab ruling.",
+  "extraction_agreed": 3,
+  "asr_ok": 3,
+  "attention": 1,
+  "records": [
+    {
+      "point_id": "POINT-A",
+      "record_id": 4,
+      "run": "supp4-runall",
+      "device": {
+        "model": "CPX-4500",
+        "serial": "SN2024-0871",
+        "voltage": "380V",
+        "power": "45kW"
+      },
+      "status": "normal",
+      "extraction_status": "agreed",
+      "stage_status": {
+        "ocr": "ok",
+        "vlm": "ok",
+        "asr": "ok"
+      },
+      "seconds": 15.77
+    },
+    {
+      "point_id": "POINT-B",
+      "record_id": 8,
+      "run": "supp5-runall",
+      "device": {
+        "model": "AC-220T",
+        "serial": "SN2023-4410",
+        "voltage": "400V",
+        "power": "22kW"
+      },
+      "status": "attention",
+      "extraction_status": "agreed",
+      "stage_status": {
+        "ocr": "ok",
+        "vlm": "ok",
+        "asr": "ok"
+      },
+      "seconds": 10.37
+    },
+    {
+      "point_id": "POINT-C",
+      "record_id": 6,
+      "run": "supp4-runall",
+      "device": {
+        "model": "CTF-880",
+        "serial": "SN2024-1029",
+        "voltage": "380V",
+        "power": "11kW"
+      },
+      "status": "normal",
+      "extraction_status": "agreed",
+      "stage_status": {
+        "ocr": "ok",
+        "vlm": "ok",
+        "asr": "ok"
+      },
+      "seconds": 10.27
+    }
+  ]
+}
