@@ -1,0 +1,136 @@
+{
+  "ocr": {
+    "per_device": [
+      {
+        "device": "DEV-001",
+        "cer": 0.0
+      },
+      {
+        "device": "DEV-002",
+        "cer": 0.0
+      },
+      {
+        "device": "DEV-003",
+        "cer": 0.0
+      },
+      {
+        "device": "DEV-004",
+        "cer": 0.0
+      },
+      {
+        "device": "DEV-005",
+        "cer": 0.0
+      },
+      {
+        "device": "DEV-006",
+        "cer": 0.0
+      }
+    ],
+    "char_accuracy_mean": 1.0
+  },
+  "asr": {
+    "per_file": [
+      {
+        "file": "speech_en_0.wav",
+        "metric": "WER",
+        "raw": 0.0,
+        "post_processed": 0.0
+      },
+      {
+        "file": "speech_en_1.wav",
+        "metric": "WER",
+        "raw": 0.0,
+        "post_processed": 0.0
+      },
+      {
+        "file": "speech_en_2.wav",
+        "metric": "WER",
+        "raw": 0.0,
+        "post_processed": 0.0
+      },
+      {
+        "file": "speech_zh_0.wav",
+        "metric": "CER",
+        "raw": 0.1579,
+        "post_processed": 0.1579
+      },
+      {
+        "file": "speech_zh_1.wav",
+        "metric": "CER",
+        "raw": 0.125,
+        "post_processed": 0.125
+      }
+    ]
+  },
+  "retrieval": {
+    "image_to_text": {
+      "recall@1": 0.7777777777777778,
+      "recall@3": 0.8888888888888888,
+      "recall@5": 1.0
+    },
+    "text_to_image": {
+      "recall@1": 0.7777777777777778,
+      "recall@3": 0.7777777777777778,
+      "recall@5": 0.8888888888888888
+    }
+  },
+  "vlm_fields": {
+    "per_device": [
+      {
+        "device": "DEV-001",
+        "fields": {
+          "model": true,
+          "serial": true,
+          "voltage": true,
+          "power": true
+        }
+      },
+      {
+        "device": "DEV-002",
+        "fields": {
+          "model": true,
+          "serial": true,
+          "voltage": true,
+          "power": true
+        }
+      },
+      {
+        "device": "DEV-003",
+        "fields": {
+          "model": true,
+          "serial": true,
+          "voltage": true,
+          "power": true
+        }
+      },
+      {
+        "device": "DEV-004",
+        "fields": {
+          "model": true,
+          "serial": true,
+          "voltage": true,
+          "power": true
+        }
+      },
+      {
+        "device": "DEV-005",
+        "fields": {
+          "model": true,
+          "serial": true,
+          "voltage": true,
+          "power": true
+        }
+      },
+      {
+        "device": "DEV-006",
+        "fields": {
+          "model": true,
+          "serial": true,
+          "voltage": true,
+          "power": true
+        }
+      }
+    ],
+    "accuracy": 1.0
+  }
+}
