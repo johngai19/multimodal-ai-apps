@@ -1,0 +1,3 @@
+edge map saved: /root/multimodal-book/code/runs/results/ch14-canny_edges.png
+BLOCKED: models not in local cache: ['lllyasviel/sd-controlnet-canny', 'stable-diffusion-v1-5/stable-diffusion-v1-5']; generation skipped, no download attempted.
+[saved] /root/multimodal-book/code/runs/results/ch14-controlnet-controlnet.json
