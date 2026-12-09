@@ -1,0 +1,10 @@
+Collecting av==14.2.0
+  Downloading av-14.2.0-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (4.6 kB)
+Downloading av-14.2.0-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (40.0 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 40.0/40.0 MB 8.3 MB/s  0:00:04
+Installing collected packages: av
+  Attempting uninstall: av
+    Found existing installation: av 19.0.2
+    Uninstalling av-19.0.2:
+      Successfully uninstalled av-19.0.2
+Successfully installed av-14.2.0
