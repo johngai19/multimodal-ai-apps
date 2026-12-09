@@ -1,0 +1,32 @@
+Traceback (most recent call last):
+  File "/root/multimodal-book/venv/lib/python3.12/site-packages/moviepy/video/io/ffmpeg_reader.py", line 904, in ffmpeg_parse_infos
+    ).parse()
+      ^^^^^^^
+  File "/root/multimodal-book/venv/lib/python3.12/site-packages/moviepy/video/io/ffmpeg_reader.py", line 606, in parse
+    if stream["stream_type"] not in self._default_streams:
+       ~~~~~~^^^^^^^^^^^^^^^
+TypeError: 'NoneType' object is not subscriptable
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/root/multimodal-book/code/ch17-short-video/assemble_short.py", line 53, in <module>
+    main()
+  File "/root/multimodal-book/code/ch17-short-video/assemble_short.py", line 27, in main
+    clip = VideoFileClip(str(clip_src))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/multimodal-book/venv/lib/python3.12/site-packages/decorator/__init__.py", line 340, in sync_fun
+    return caller(func, *(extras + args), **kw)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/multimodal-book/venv/lib/python3.12/site-packages/moviepy/decorators.py", line 102, in wrapper
+    return func(*new_args, **new_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/multimodal-book/venv/lib/python3.12/site-packages/moviepy/video/io/VideoFileClip.py", line 109, in __init__
+    self.reader = FFMPEG_VideoReader(
+                  ^^^^^^^^^^^^^^^^^^^
+  File "/root/multimodal-book/venv/lib/python3.12/site-packages/moviepy/video/io/ffmpeg_reader.py", line 35, in __init__
+    infos = ffmpeg_parse_infos(
+            ^^^^^^^^^^^^^^^^^^^
+  File "/root/multimodal-book/venv/lib/python3.12/site-packages/moviepy/video/io/ffmpeg_reader.py", line 909, in ffmpeg_parse_infos
+    raise FileNotFoundError(f"'{filename}' not found")
+FileNotFoundError: '/root/multimodal-book/code/assets/generated/gateway_h3_clip.mp4' not found
