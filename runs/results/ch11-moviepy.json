@@ -1,0 +1,8 @@
+{
+  "input": "inspection_clip.mp4",
+  "output": "inspection_brief.mp4",
+  "duration_s": 9.6,
+  "segments": 3,
+  "subtitles": 3,
+  "title_card_s": 1.5
+}
