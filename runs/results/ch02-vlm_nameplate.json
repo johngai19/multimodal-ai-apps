@@ -1,0 +1,83 @@
+{
+  "model": "Qwen/Qwen3-VL-4B-Instruct",
+  "results": [
+    {
+      "device": "DEV-001",
+      "description": "This is the nameplate for a CPX-4500 centrifugal pump, manufactured in 2023, rated at 380V and 45kW, with a flow capacity of 120 m³/h, and serial number SN2024-0871.",
+      "raw_json_answer": "{\n  \"model\": \"CPX-4500\",\n  \"serial\": \"SN2024-0871\",\n  \"voltage\": \"380V\",\n  \"power\": \"45kW\"\n}",
+      "parsed": {
+        "model": "CPX-4500",
+        "serial": "SN2024-0871",
+        "voltage": "380V",
+        "power": "45kW"
+      },
+      "desc_seconds": 693.67,
+      "extract_seconds": 1.82
+    },
+    {
+      "device": "DEV-002",
+      "description": "This is a nameplate for an AC-220T air compressor, model SN2023-4410, manufactured in 2022, rated at 400V and 22kW with a capacity of 3.2 m³/min.",
+      "raw_json_answer": "{\n  \"model\": \"AC-220T\",\n  \"serial\": \"SN2023-4410\",\n  \"voltage\": \"400V\",\n  \"power\": \"22kW\"\n}",
+      "parsed": {
+        "model": "AC-220T",
+        "serial": "SN2023-4410",
+        "voltage": "400V",
+        "power": "22kW"
+      },
+      "desc_seconds": 2.06,
+      "extract_seconds": 1.79
+    },
+    {
+      "device": "DEV-003",
+      "description": "This is a nameplate for a cooling tower fan, model CTF-880, manufactured in 2024, rated at 380V and 11kW, with a airflow capacity of 8,500 m³/h, and serial number SN2024-1029.",
+      "raw_json_answer": "{\n  \"model\": \"CTF-880\",\n  \"serial\": \"SN2024-1029\",\n  \"voltage\": \"380V\",\n  \"power\": \"11kW\"\n}",
+      "parsed": {
+        "model": "CTF-880",
+        "serial": "SN2024-1029",
+        "voltage": "380V",
+        "power": "11kW"
+      },
+      "desc_seconds": 2.3,
+      "extract_seconds": 1.79
+    },
+    {
+      "device": "DEV-004",
+      "description": "This is the inspection plate for a hydraulic press, model HP-1600, manufactured in 2021, with a 400V power rating and 30kW capacity, serial number SN2022-7735.",
+      "raw_json_answer": "{\n  \"model\": \"HP-1600\",\n  \"serial\": \"SN2022-7735\",\n  \"voltage\": \"400V\",\n  \"power\": \"30kW\"\n}",
+      "parsed": {
+        "model": "HP-1600",
+        "serial": "SN2022-7735",
+        "voltage": "400V",
+        "power": "30kW"
+      },
+      "desc_seconds": 1.92,
+      "extract_seconds": 1.78
+    },
+    {
+      "device": "DEV-005",
+      "description": "This is a nameplate for a CM-75B conveyor motor, manufactured in 2023, rated at 220V and 7.5kW power, with serial number SN2024-2093. The plate includes a QR code and a reminder to keep it clean.",
+      "raw_json_answer": "{\n  \"model\": \"CM-75B\",\n  \"serial\": \"SN2024-2093\",\n  \"voltage\": \"220V\",\n  \"power\": \"7.5kW\"\n}",
+      "parsed": {
+        "model": "CM-75B",
+        "serial": "SN2024-2093",
+        "voltage": "220V",
+        "power": "7.5kW"
+      },
+      "desc_seconds": 2.22,
+      "extract_seconds": 1.78
+    },
+    {
+      "device": "DEV-006",
+      "description": "This is the nameplate for a BFP-320 Boiler Feed Pump, manufactured in 2022, with a 380V power rating, 55kW capacity, and a flow rate of 95 m³/h, as indicated by the serial number SN2023-5562.",
+      "raw_json_answer": "{\n  \"model\": \"BFP-320\",\n  \"serial\": \"SN2023-5562\",\n  \"voltage\": \"380V\",\n  \"power\": \"55kW\"\n}",
+      "parsed": {
+        "model": "BFP-320",
+        "serial": "SN2023-5562",
+        "voltage": "380V",
+        "power": "55kW"
+      },
+      "desc_seconds": 2.33,
+      "extract_seconds": 1.78
+    }
+  ]
+}
