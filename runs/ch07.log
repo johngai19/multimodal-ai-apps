@@ -1,0 +1,7 @@
+speech_en_0.wav -> Pump CPX-4500 inspection complete. Bearing temperature is normal, no leakage found.
+speech_en_1.wav -> Compressor AC-220T has abnormal vibration. Recommend replacing the coupling this week.
+speech_en_2.wav -> Cooling tower fan CTF-880 is running normally. Belt tension needs adjustment.
+speech_zh_0.wav -> 锅炉及水泵检查完成,压力正常无泄漏。
+speech_zh_1.wav -> 输送带电机有异响建议更换轴承
+[saved] /root/multimodal-book/code/runs/results/ch07-asr.json
+ch07 done
