@@ -1,0 +1,145 @@
+{
+  "summary": {
+    "model": "qwen/qwen3-vl-30b-a3b-instruct",
+    "route": "openrouter",
+    "items": 8,
+    "schema_success": 8,
+    "schema_success_rate": 1.0,
+    "items_needing_retry": 0,
+    "total_attempts": 8,
+    "field_accuracy": 1.0,
+    "total_seconds": 11.7,
+    "mean_seconds_per_item": 1.47,
+    "throughput_items_per_min": 40.9
+  },
+  "results": [
+    {
+      "image": "nameplate_DEV-001.png",
+      "parsed": {
+        "model": "CPX-4500",
+        "serial": "SN2024-0871",
+        "voltage": "380V",
+        "power": "45kW"
+      },
+      "attempts": 1,
+      "validation_errors": [],
+      "field_ok": {
+        "model": true,
+        "serial": true,
+        "voltage": true,
+        "power": true
+      },
+      "seconds": 1.48
+    },
+    {
+      "image": "nameplate_DEV-002.png",
+      "parsed": {
+        "model": "AC-220T",
+        "serial": "SN2023-4410",
+        "voltage": "400V",
+        "power": "22kW"
+      },
+      "attempts": 1,
+      "validation_errors": [],
+      "field_ok": {
+        "model": true,
+        "serial": true,
+        "voltage": true,
+        "power": true
+      },
+      "seconds": 0.91
+    },
+    {
+      "image": "nameplate_DEV-003.png",
+      "parsed": {
+        "model": "CTF-880",
+        "serial": "SN2024-1029",
+        "voltage": "380V",
+        "power": "11kW"
+      },
+      "attempts": 1,
+      "validation_errors": [],
+      "field_ok": {
+        "model": true,
+        "serial": true,
+        "voltage": true,
+        "power": true
+      },
+      "seconds": 0.9
+    },
+    {
+      "image": "nameplate_DEV-004.png",
+      "parsed": {
+        "model": "HP-1600",
+        "serial": "SN2022-7735",
+        "voltage": "400V",
+        "power": "30kW"
+      },
+      "attempts": 1,
+      "validation_errors": [],
+      "field_ok": {
+        "model": true,
+        "serial": true,
+        "voltage": true,
+        "power": true
+      },
+      "seconds": 0.92
+    },
+    {
+      "image": "nameplate_DEV-005.png",
+      "parsed": {
+        "model": "CM-75B",
+        "serial": "SN2024-2093",
+        "voltage": "220V",
+        "power": "7.5kW"
+      },
+      "attempts": 1,
+      "validation_errors": [],
+      "field_ok": {
+        "model": true,
+        "serial": true,
+        "voltage": true,
+        "power": true
+      },
+      "seconds": 1.2
+    },
+    {
+      "image": "nameplate_DEV-006.png",
+      "parsed": {
+        "model": "BFP-320",
+        "serial": "SN2023-5562",
+        "voltage": "380V",
+        "power": "55kW"
+      },
+      "attempts": 1,
+      "validation_errors": [],
+      "field_ok": {
+        "model": true,
+        "serial": true,
+        "voltage": true,
+        "power": true
+      },
+      "seconds": 1.05
+    },
+    {
+      "image": "doc_summary.png",
+      "parsed": {
+        "description": "This image is a \"Weekly Inspection Summary\" for Plant A, Week 2026-W49, conducted by Inspector Team 3. It provides a status report on four pieces of equipment:\n\n- **Pump (CPX-4500):** Status is OK, temperature is 62°C, no action required.\n- **Compressor (AC-220T):** Status is WARN, temperature is 78°C, and the action is to replace the coupler. The notes indicate that the compressor has had vibration above the threshold for two consecutive checks, and maintenance should be scheduled before Friday.\n- **Fan (CTF-880):** Status is OK, temperature is 55°C, and the action is to adjust the belt.\n- **Press (HP-1600):** Status is OK, temperature is 48°C, and no action is required."
+      },
+      "attempts": 1,
+      "validation_errors": [],
+      "field_ok": null,
+      "seconds": 3.3
+    },
+    {
+      "image": "ui_console.png",
+      "parsed": {
+        "description": "This image displays an \"Inspection Console\" for a device named CPX-4500. The device is currently running, with a temperature of 62°C and a pressure of 0.82 MPa. There are two active alerts: high vibration on the AC-220T and a loose belt on the CTF-880. The console provides options to \"Start Inspection\" or \"View Reports\"."
+      },
+      "attempts": 1,
+      "validation_errors": [],
+      "field_ok": null,
+      "seconds": 1.97
+    }
+  ]
+}
