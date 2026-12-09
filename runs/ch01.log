@@ -1,0 +1,16 @@
+{
+  "report_type": "equipment_inspection",
+  "device": {
+    "model": "<placeholder>",
+    "serial": "<placeholder>"
+  },
+  "voice_conclusion": "<placeholder transcript>",
+  "operator_note": "Bearing temperature checked on site.",
+  "status": "draft",
+  "attachments": [
+    "/root/multimodal-book/code/assets/nameplate_DEV-001.png",
+    "/root/multimodal-book/code/assets/speech_en_0.wav"
+  ]
+}
+[saved] /root/multimodal-book/code/runs/results/ch01-report.json
+ch01 OK: skeleton pipeline produced a report JSON
