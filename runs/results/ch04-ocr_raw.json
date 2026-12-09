@@ -1,0 +1,185 @@
+{
+  "engine": "paddleocr",
+  "results": [
+    {
+      "image": "nameplate_DEV-001.png",
+      "lines": [
+        "CENTRIFUGAL PUMP",
+        "Model:",
+        "CPX-4500",
+        "Serial No:",
+        "SN2024-0871",
+        "Voltage:",
+        "380V",
+        "Power:",
+        "45kW",
+        "Flow:",
+        "120 m3/h",
+        "Year:",
+        "2023",
+        "INSPECTION PLATE - KEEP CLEAN"
+      ],
+      "text": "CENTRIFUGAL PUMP Model: CPX-4500 Serial No: SN2024-0871 Voltage: 380V Power: 45kW Flow: 120 m3/h Year: 2023 INSPECTION PLATE - KEEP CLEAN",
+      "seconds": 6.31
+    },
+    {
+      "image": "nameplate_DEV-002.png",
+      "lines": [
+        "AIR COMPRESSOR",
+        "Model:",
+        "AC-220T",
+        "Serial No:",
+        "SN2023-4410",
+        "Voltage:",
+        "400V",
+        "Power:",
+        "22kW",
+        "Flow:",
+        "3.2 m3/min",
+        "Year:",
+        "2022",
+        "INSPECTION PLATE - KEEP CLEAN"
+      ],
+      "text": "AIR COMPRESSOR Model: AC-220T Serial No: SN2023-4410 Voltage: 400V Power: 22kW Flow: 3.2 m3/min Year: 2022 INSPECTION PLATE - KEEP CLEAN",
+      "seconds": 6.09
+    },
+    {
+      "image": "nameplate_DEV-003.png",
+      "lines": [
+        "COOLING TOWER FAN",
+        "Model:",
+        "CTF-880",
+        "Serial No:",
+        "SN2024-1029",
+        "Voltage:",
+        "380V",
+        "Power:",
+        "11kW",
+        "Flow:",
+        "8500 m3/h",
+        "Year:",
+        "2024",
+        "INSPECTION PLATE - KEEP CLEAN"
+      ],
+      "text": "COOLING TOWER FAN Model: CTF-880 Serial No: SN2024-1029 Voltage: 380V Power: 11kW Flow: 8500 m3/h Year: 2024 INSPECTION PLATE - KEEP CLEAN",
+      "seconds": 6.04
+    },
+    {
+      "image": "nameplate_DEV-004.png",
+      "lines": [
+        "HYDRAULIC PRESS",
+        "Model:",
+        "HP-1600",
+        "Serial No:",
+        "SN2022-7735",
+        "Voltage:",
+        "400V",
+        "Power:",
+        "30kW",
+        "Flow:",
+        "N/A",
+        "Year:",
+        "2021",
+        "INSPECTION PLATE - KEEP CLEAN"
+      ],
+      "text": "HYDRAULIC PRESS Model: HP-1600 Serial No: SN2022-7735 Voltage: 400V Power: 30kW Flow: N/A Year: 2021 INSPECTION PLATE - KEEP CLEAN",
+      "seconds": 5.94
+    },
+    {
+      "image": "nameplate_DEV-005.png",
+      "lines": [
+        "CONVEYOR MOTOR",
+        "Model:",
+        "CM-75B",
+        "Serial No:",
+        "SN2024-2093",
+        "Voltage:",
+        "220V",
+        "Power:",
+        "7.5kW",
+        "Flow:",
+        "N/A",
+        "Year:",
+        "2023",
+        "INSPECTION PLATE - KEEP CLEAN"
+      ],
+      "text": "CONVEYOR MOTOR Model: CM-75B Serial No: SN2024-2093 Voltage: 220V Power: 7.5kW Flow: N/A Year: 2023 INSPECTION PLATE - KEEP CLEAN",
+      "seconds": 6.08
+    },
+    {
+      "image": "nameplate_DEV-006.png",
+      "lines": [
+        "BOILER FEED PUMP",
+        "Model:",
+        "BFP-320",
+        "Serial No:",
+        "SN2023-5562",
+        "Voltage:",
+        "380V",
+        "Power:",
+        "55kW",
+        "Flow:",
+        "95 m3/h",
+        "Year:",
+        "2022",
+        "INSPECTION PLATE - KEEP CLEAN"
+      ],
+      "text": "BOILER FEED PUMP Model: BFP-320 Serial No: SN2023-5562 Voltage: 380V Power: 55kW Flow: 95 m3/h Year: 2022 INSPECTION PLATE - KEEP CLEAN",
+      "seconds": 6.02
+    },
+    {
+      "image": "doc_summary.png",
+      "lines": [
+        "Weekly Inspection Summary",
+        "Site: Plant A Week: 2026-W49",
+        "Inspector: Team 3",
+        "Device",
+        "Model",
+        "Status",
+        "Temp C",
+        "Action",
+        "Pump",
+        "CPX-4500",
+        "OK",
+        "62",
+        "None",
+        "Compressor",
+        "AC-220T",
+        "WARN",
+        "78",
+        "Replace cou",
+        "Fan",
+        "CTF-880",
+        "OK",
+        "55",
+        "Adjust belt",
+        "Press",
+        "HP-1600",
+        "OK",
+        "48",
+        "None",
+        "Notes: Compressor vibration above threshold on two",
+        "consecutive checks. Schedule maintenance before Friday."
+      ],
+      "text": "Weekly Inspection Summary Site: Plant A Week: 2026-W49 Inspector: Team 3 Device Model Status Temp C Action Pump CPX-4500 OK 62 None Compressor AC-220T WARN 78 Replace cou Fan CTF-880 OK 55 Adjust belt Press HP-1600 OK 48 None Notes: Compressor vibration above threshold on two consecutive checks. Schedule maintenance before Friday.",
+      "seconds": 14.09
+    },
+    {
+      "image": "ui_console.png",
+      "lines": [
+        "Inspection Console",
+        "Device: CPX-4500",
+        "Alerts",
+        "Status: RUNNING",
+        "! AC-220T vibration high",
+        "Temp: 62 C",
+        "! CTF-880 belt loose",
+        "Pressure: 0.82 MPa",
+        "Start Inspection",
+        "View Reports"
+      ],
+      "text": "Inspection Console Device: CPX-4500 Alerts Status: RUNNING ! AC-220T vibration high Temp: 62 C ! CTF-880 belt loose Pressure: 0.82 MPa Start Inspection View Reports",
+      "seconds": 6.29
+    }
+  ]
+}
