@@ -1,0 +1,9 @@
+{
+  "status": "blocked_model_not_cached",
+  "missing": [
+    "lllyasviel/sd-controlnet-canny",
+    "stable-diffusion-v1-5/stable-diffusion-v1-5"
+  ],
+  "edge_map": "ch14-canny_edges.png",
+  "source": "panel_1.png"
+}
