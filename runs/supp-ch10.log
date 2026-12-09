@@ -1,0 +1,2 @@
+BLOCKED: Systran/faster-whisper-large-v3 is not in the local model cache and downloading is not permitted in this run. Exiting.
+[saved] /root/multimodal-book/code/runs/results/ch10-asr-adapt-adaptation.json
