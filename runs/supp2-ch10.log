@@ -1,0 +1,8 @@
+speech_en_0.wav {'baseline': 0.1818, 'biased': 0.0, 'adapted': 0.0}
+speech_en_1.wav {'baseline': 0.0909, 'biased': 0.0, 'adapted': 0.0}
+speech_en_2.wav {'baseline': 0.0, 'biased': 0.0, 'adapted': 0.0}
+speech_zh_0.wav {'baseline': 0.1579, 'biased': 0.1579, 'adapted': 0.1053}
+speech_zh_1.wav {'baseline': 0.0625, 'biased': 0.0625, 'adapted': 0.0625}
+averages: {'baseline': 0.0986, 'biased': 0.0441, 'adapted': 0.0336}
+[saved] /root/multimodal-book/code/runs/results/ch10-asr-adapt-adaptation.json
+ch10-asr-adapt done
