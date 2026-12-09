@@ -1,0 +1,59 @@
+{
+  "points": 3,
+  "extraction_agreed": 2,
+  "asr_ok": 3,
+  "attention": 1,
+  "records": [
+    {
+      "point_id": "POINT-A",
+      "device": {
+        "model": "CPX-4500",
+        "serial": "SN2024-0871",
+        "voltage": "380V",
+        "power": "45kW"
+      },
+      "status": "normal",
+      "extraction_status": "agreed",
+      "stage_status": {
+        "ocr": "ok",
+        "vlm": "ok",
+        "asr": "ok"
+      },
+      "seconds": 15.77
+    },
+    {
+      "point_id": "POINT-B",
+      "device": {
+        "model": "AC-220T",
+        "serial": "SN2023-4410",
+        "voltage": "400V",
+        "power": "22kW"
+      },
+      "status": "attention",
+      "extraction_status": "review",
+      "stage_status": {
+        "ocr": "ok",
+        "vlm": "failed: VLM failed: VLM API call failed: HTTPSConnectionPool(host='openrouter.ai', port=443): Max retries exceeded with url: /api/v1/chat/completions (Caused by NameResolutionError(\"HTTPSConnection(host='openrouter.ai', port=443): Failed to resolve 'openrouter.ai' ([Errno -3] Temporary failure in name resolution)\"))",
+        "asr": "ok"
+      },
+      "seconds": 22.9
+    },
+    {
+      "point_id": "POINT-C",
+      "device": {
+        "model": "CTF-880",
+        "serial": "SN2024-1029",
+        "voltage": "380V",
+        "power": "11kW"
+      },
+      "status": "normal",
+      "extraction_status": "agreed",
+      "stage_status": {
+        "ocr": "ok",
+        "vlm": "ok",
+        "asr": "ok"
+      },
+      "seconds": 10.27
+    }
+  ]
+}
