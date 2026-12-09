@@ -1,0 +1,14 @@
+{
+  "report_type": "equipment_inspection",
+  "device": {
+    "model": "<placeholder>",
+    "serial": "<placeholder>"
+  },
+  "voice_conclusion": "<placeholder transcript>",
+  "operator_note": "Bearing temperature checked on site.",
+  "status": "draft",
+  "attachments": [
+    "/home/hatch/workspace/tutorial-book/book5-multimodal/code/assets/nameplate_DEV-001.png",
+    "/home/hatch/workspace/tutorial-book/book5-multimodal/code/assets/speech_en_0.wav"
+  ]
+}
