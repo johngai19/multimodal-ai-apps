@@ -1,0 +1,31 @@
+{
+  "device": {
+    "model": "AC-220T",
+    "serial": "SN2023-4410",
+    "voltage": "400V",
+    "power": "22kW"
+  },
+  "ocr_fields": {
+    "model": "AC-220T",
+    "serial": "SN2023-4410",
+    "voltage": "400V",
+    "power": "22kW"
+  },
+  "vlm_fields": {
+    "model": "AC-220T",
+    "serial": "SN2023-4410",
+    "voltage": "400V",
+    "power": "22kW"
+  },
+  "field_agreement": {
+    "model": true,
+    "serial": true,
+    "voltage": true,
+    "power": true
+  },
+  "voice_conclusion": "Compressor AC220T has abnormal vibration. Recommend replacing the coupling this week.",
+  "voice_language": "en",
+  "status": "attention",
+  "photo": "nameplate_DEV-002.png",
+  "audio": "speech_en_1.wav"
+}
