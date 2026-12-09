@@ -1,0 +1,203 @@
+FFF.....                                                                 [100%]
+=================================== FAILURES ===================================
+_________________________________ test_health __________________________________
+
+tmp_path = PosixPath('/tmp/pytest-of-root/pytest-0/test_health0')
+
+    def test_health(tmp_path):
+>       r = _client(tmp_path).get("/health")
+            ^^^^^^^^^^^^^^^^^
+
+tests/test_api.py:23: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/test_api.py:20: in _client
+    return TestClient(create_app(str(p)))
+                      ^^^^^^^^^^^^^^^^^^
+nameplate_system/service.py:31: in create_app
+    @app.post("/extract")
+     ^^^^^^^^^^^^^^^^^^^^
+../../venv/lib/python3.12/site-packages/fastapi/routing.py:3285: in decorator
+    self.add_api_route(
+../../venv/lib/python3.12/site-packages/fastapi/routing.py:3194: in add_api_route
+    route = route_class(
+../../venv/lib/python3.12/site-packages/fastapi/routing.py:1288: in __init__
+    _populate_api_route_state(
+../../venv/lib/python3.12/site-packages/fastapi/routing.py:1152: in _populate_api_route_state
+    ) = _build_dependant_with_parameterless_dependencies(
+../../venv/lib/python3.12/site-packages/fastapi/routing.py:933: in _build_dependant_with_parameterless_dependencies
+    dependant = get_dependant(path=path, call=call, scope="function")
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+../../venv/lib/python3.12/site-packages/fastapi/dependencies/utils.py:328: in get_dependant
+    param_details = analyze_param(
+../../venv/lib/python3.12/site-packages/fastapi/dependencies/utils.py:568: in analyze_param
+    ensure_multipart_is_installed()
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+    def ensure_multipart_is_installed() -> None:
+        try:
+            from python_multipart import __version__
+    
+            # Import an attribute that can be mocked/deleted in testing
+            assert __version__ > "0.0.12"
+        except (ImportError, AssertionError):
+            try:
+                # __version__ is available in both multiparts, and can be mocked
+                from multipart import (  # type: ignore[no-redef,import-untyped]
+                    __version__,  # noqa: F401
+                )
+    
+                try:
+                    # parse_options_header is only available in the right multipart
+                    from multipart.multipart import (  # type: ignore[import-untyped]
+                        parse_options_header,  # noqa: F401
+                    )
+                except ImportError:
+                    logger.error(multipart_incorrect_install_error)
+                    raise RuntimeError(multipart_incorrect_install_error) from None
+            except ImportError:
+                logger.error(multipart_not_installed_error)
+>               raise RuntimeError(multipart_not_installed_error) from None
+E               RuntimeError: Form data requires "python-multipart" to be installed. 
+E               You can install "python-multipart" with: 
+E               
+E               pip install python-multipart
+
+../../venv/lib/python3.12/site-packages/fastapi/dependencies/utils.py:142: RuntimeError
+----------------------------- Captured stdout call -----------------------------
+{"ts": "2026-12-07T09:24:00", "level": "ERROR", "logger": "fastapi", "request_id": "-", "msg": "Form data requires \"python-multipart\" to be installed. \nYou can install \"python-multipart\" with: \n\npip install python-multipart\n"}
+_______________________ test_extract_nameplate_ocr_only ________________________
+
+tmp_path = PosixPath('/tmp/pytest-of-root/pytest-0/test_extract_nameplate_ocr_onl0')
+
+    def test_extract_nameplate_ocr_only(tmp_path):
+        img = (ASSETS / "nameplate_DEV-001.png").read_bytes()
+>       r = _client(tmp_path).post("/extract", files={"file": ("nameplate_DEV-001.png", img, "image/png")})
+            ^^^^^^^^^^^^^^^^^
+
+tests/test_api.py:28: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/test_api.py:20: in _client
+    return TestClient(create_app(str(p)))
+                      ^^^^^^^^^^^^^^^^^^
+nameplate_system/service.py:31: in create_app
+    @app.post("/extract")
+     ^^^^^^^^^^^^^^^^^^^^
+../../venv/lib/python3.12/site-packages/fastapi/routing.py:3285: in decorator
+    self.add_api_route(
+../../venv/lib/python3.12/site-packages/fastapi/routing.py:3194: in add_api_route
+    route = route_class(
+../../venv/lib/python3.12/site-packages/fastapi/routing.py:1288: in __init__
+    _populate_api_route_state(
+../../venv/lib/python3.12/site-packages/fastapi/routing.py:1152: in _populate_api_route_state
+    ) = _build_dependant_with_parameterless_dependencies(
+../../venv/lib/python3.12/site-packages/fastapi/routing.py:933: in _build_dependant_with_parameterless_dependencies
+    dependant = get_dependant(path=path, call=call, scope="function")
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+../../venv/lib/python3.12/site-packages/fastapi/dependencies/utils.py:328: in get_dependant
+    param_details = analyze_param(
+../../venv/lib/python3.12/site-packages/fastapi/dependencies/utils.py:568: in analyze_param
+    ensure_multipart_is_installed()
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+    def ensure_multipart_is_installed() -> None:
+        try:
+            from python_multipart import __version__
+    
+            # Import an attribute that can be mocked/deleted in testing
+            assert __version__ > "0.0.12"
+        except (ImportError, AssertionError):
+            try:
+                # __version__ is available in both multiparts, and can be mocked
+                from multipart import (  # type: ignore[no-redef,import-untyped]
+                    __version__,  # noqa: F401
+                )
+    
+                try:
+                    # parse_options_header is only available in the right multipart
+                    from multipart.multipart import (  # type: ignore[import-untyped]
+                        parse_options_header,  # noqa: F401
+                    )
+                except ImportError:
+                    logger.error(multipart_incorrect_install_error)
+                    raise RuntimeError(multipart_incorrect_install_error) from None
+            except ImportError:
+                logger.error(multipart_not_installed_error)
+>               raise RuntimeError(multipart_not_installed_error) from None
+E               RuntimeError: Form data requires "python-multipart" to be installed. 
+E               You can install "python-multipart" with: 
+E               
+E               pip install python-multipart
+
+../../venv/lib/python3.12/site-packages/fastapi/dependencies/utils.py:142: RuntimeError
+----------------------------- Captured stdout call -----------------------------
+{"ts": "2026-12-07T09:24:00", "level": "ERROR", "logger": "fastapi", "request_id": "-", "msg": "Form data requires \"python-multipart\" to be installed. \nYou can install \"python-multipart\" with: \n\npip install python-multipart\n"}
+__________________________ test_empty_upload_rejected __________________________
+
+tmp_path = PosixPath('/tmp/pytest-of-root/pytest-0/test_empty_upload_rejected0')
+
+    def test_empty_upload_rejected(tmp_path):
+>       r = _client(tmp_path).post("/extract", files={"file": ("x.png", b"", "image/png")})
+            ^^^^^^^^^^^^^^^^^
+
+tests/test_api.py:35: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/test_api.py:20: in _client
+    return TestClient(create_app(str(p)))
+                      ^^^^^^^^^^^^^^^^^^
+nameplate_system/service.py:31: in create_app
+    @app.post("/extract")
+     ^^^^^^^^^^^^^^^^^^^^
+../../venv/lib/python3.12/site-packages/fastapi/routing.py:3285: in decorator
+    self.add_api_route(
+../../venv/lib/python3.12/site-packages/fastapi/routing.py:3194: in add_api_route
+    route = route_class(
+../../venv/lib/python3.12/site-packages/fastapi/routing.py:1288: in __init__
+    _populate_api_route_state(
+../../venv/lib/python3.12/site-packages/fastapi/routing.py:1152: in _populate_api_route_state
+    ) = _build_dependant_with_parameterless_dependencies(
+../../venv/lib/python3.12/site-packages/fastapi/routing.py:933: in _build_dependant_with_parameterless_dependencies
+    dependant = get_dependant(path=path, call=call, scope="function")
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+../../venv/lib/python3.12/site-packages/fastapi/dependencies/utils.py:328: in get_dependant
+    param_details = analyze_param(
+../../venv/lib/python3.12/site-packages/fastapi/dependencies/utils.py:568: in analyze_param
+    ensure_multipart_is_installed()
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+    def ensure_multipart_is_installed() -> None:
+        try:
+            from python_multipart import __version__
+    
+            # Import an attribute that can be mocked/deleted in testing
+            assert __version__ > "0.0.12"
+        except (ImportError, AssertionError):
+            try:
+                # __version__ is available in both multiparts, and can be mocked
+                from multipart import (  # type: ignore[no-redef,import-untyped]
+                    __version__,  # noqa: F401
+                )
+    
+                try:
+                    # parse_options_header is only available in the right multipart
+                    from multipart.multipart import (  # type: ignore[import-untyped]
+                        parse_options_header,  # noqa: F401
+                    )
+                except ImportError:
+                    logger.error(multipart_incorrect_install_error)
+                    raise RuntimeError(multipart_incorrect_install_error) from None
+            except ImportError:
+                logger.error(multipart_not_installed_error)
+>               raise RuntimeError(multipart_not_installed_error) from None
+E               RuntimeError: Form data requires "python-multipart" to be installed. 
+E               You can install "python-multipart" with: 
+E               
+E               pip install python-multipart
+
+../../venv/lib/python3.12/site-packages/fastapi/dependencies/utils.py:142: RuntimeError
+----------------------------- Captured stdout call -----------------------------
+{"ts": "2026-12-07T09:24:00", "level": "ERROR", "logger": "fastapi", "request_id": "-", "msg": "Form data requires \"python-multipart\" to be installed. \nYou can install \"python-multipart\" with: \n\npip install python-multipart\n"}
+=========================== short test summary info ============================
+FAILED tests/test_api.py::test_health - RuntimeError: Form data requires "pyt...
+FAILED tests/test_api.py::test_extract_nameplate_ocr_only - RuntimeError: For...
+FAILED tests/test_api.py::test_empty_upload_rejected - RuntimeError: Form dat...
+3 failed, 5 passed in 0.49s
