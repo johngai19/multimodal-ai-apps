@@ -1,0 +1,231 @@
+{
+  "devices": {
+    "DEV-001": {
+      "id": "DEV-001",
+      "name": "Centrifugal Pump",
+      "model": "CPX-4500",
+      "serial": "SN2024-0871",
+      "voltage": "380V",
+      "power": "45kW",
+      "flow": "120 m3/h",
+      "year": "2023",
+      "image": "nameplate_DEV-001.png"
+    },
+    "DEV-002": {
+      "id": "DEV-002",
+      "name": "Air Compressor",
+      "model": "AC-220T",
+      "serial": "SN2023-4410",
+      "voltage": "400V",
+      "power": "22kW",
+      "flow": "3.2 m3/min",
+      "year": "2022",
+      "image": "nameplate_DEV-002.png"
+    },
+    "DEV-003": {
+      "id": "DEV-003",
+      "name": "Cooling Tower Fan",
+      "model": "CTF-880",
+      "serial": "SN2024-1029",
+      "voltage": "380V",
+      "power": "11kW",
+      "flow": "8500 m3/h",
+      "year": "2024",
+      "image": "nameplate_DEV-003.png"
+    },
+    "DEV-004": {
+      "id": "DEV-004",
+      "name": "Hydraulic Press",
+      "model": "HP-1600",
+      "serial": "SN2022-7735",
+      "voltage": "400V",
+      "power": "30kW",
+      "flow": "N/A",
+      "year": "2021",
+      "image": "nameplate_DEV-004.png"
+    },
+    "DEV-005": {
+      "id": "DEV-005",
+      "name": "Conveyor Motor",
+      "model": "CM-75B",
+      "serial": "SN2024-2093",
+      "voltage": "220V",
+      "power": "7.5kW",
+      "flow": "N/A",
+      "year": "2023",
+      "image": "nameplate_DEV-005.png"
+    },
+    "DEV-006": {
+      "id": "DEV-006",
+      "name": "Boiler Feed Pump",
+      "model": "BFP-320",
+      "serial": "SN2023-5562",
+      "voltage": "380V",
+      "power": "55kW",
+      "flow": "95 m3/h",
+      "year": "2022",
+      "image": "nameplate_DEV-006.png"
+    }
+  },
+  "panels": {
+    "panel_1": {
+      "caption": "control panel with pressure gauge, red valve and warning light",
+      "objects": [
+        {
+          "label": "gauge",
+          "box": [
+            72,
+            62,
+            182,
+            172
+          ]
+        },
+        {
+          "label": "valve",
+          "box": [
+            269,
+            83,
+            359,
+            173
+          ]
+        },
+        {
+          "label": "pipe",
+          "box": [
+            46,
+            298,
+            546,
+            338
+          ]
+        },
+        {
+          "label": "motor",
+          "box": [
+            635,
+            246,
+            835,
+            386
+          ]
+        },
+        {
+          "label": "warning_light",
+          "box": [
+            700,
+            62,
+            760,
+            122
+          ]
+        },
+        {
+          "label": "switch",
+          "box": [
+            434,
+            89,
+            504,
+            199
+          ]
+        }
+      ]
+    },
+    "panel_2": {
+      "caption": "pump station panel with motor, pipe and green switch",
+      "objects": [
+        {
+          "label": "gauge",
+          "box": [
+            49,
+            68,
+            159,
+            178
+          ]
+        },
+        {
+          "label": "valve",
+          "box": [
+            272,
+            72,
+            362,
+            162
+          ]
+        },
+        {
+          "label": "pipe",
+          "box": [
+            53,
+            293,
+            553,
+            333
+          ]
+        },
+        {
+          "label": "motor",
+          "box": [
+            620,
+            244,
+            820,
+            384
+          ]
+        },
+        {
+          "label": "warning_light",
+          "box": [
+            700,
+            70,
+            760,
+            130
+          ]
+        }
+      ]
+    },
+    "panel_3": {
+      "caption": "boiler room panel with gauge and yellow warning light",
+      "objects": [
+        {
+          "label": "gauge",
+          "box": [
+            75,
+            51,
+            185,
+            161
+          ]
+        },
+        {
+          "label": "pipe",
+          "box": [
+            47,
+            292,
+            547,
+            332
+          ]
+        },
+        {
+          "label": "motor",
+          "box": [
+            616,
+            235,
+            816,
+            375
+          ]
+        },
+        {
+          "label": "warning_light",
+          "box": [
+            708,
+            59,
+            768,
+            119
+          ]
+        },
+        {
+          "label": "switch",
+          "box": [
+            413,
+            99,
+            483,
+            209
+          ]
+        }
+      ]
+    }
+  }
+}
