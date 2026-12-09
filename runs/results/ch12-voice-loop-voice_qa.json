@@ -1,0 +1,11 @@
+{
+  "question_file": "speech_en_1.wav",
+  "transcript": "Compressor AC-220T has abnormal vibration. Recommend replacing the coupling this week.",
+  "language": null,
+  "intent": "attention",
+  "answer": "Device AC-220T needs attention: the voice note reports abnormal vibration. Status is attention.",
+  "answer_audio": "ch12-voice-loop_answer.mp3",
+  "asr_seconds": 3.25,
+  "tts_seconds": 4.85,
+  "route": "fleet-gateway"
+}
