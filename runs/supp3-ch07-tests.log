@@ -1,0 +1,259 @@
+FF......                                                                 [100%]
+=================================== FAILURES ===================================
+_________________________________ test_health __________________________________
+
+tmp_path = PosixPath('/tmp/pytest-of-root/pytest-1/test_health0')
+
+    def test_health(tmp_path):
+>       r = _client(tmp_path).get("/health")
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_api.py:23: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+../../venv/lib/python3.12/site-packages/httpx2/_client.py:1113: in get
+    return self.request(
+../../venv/lib/python3.12/site-packages/starlette/testclient.py:518: in request
+    return super().request(
+../../venv/lib/python3.12/site-packages/httpx2/_client.py:794: in request
+    return self.send(request, auth=auth, follow_redirects=follow_redirects)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+../../venv/lib/python3.12/site-packages/httpx2/_client.py:991: in send
+    raise exc
+../../venv/lib/python3.12/site-packages/httpx2/_client.py:985: in send
+    response.read()
+../../venv/lib/python3.12/site-packages/httpx2/_models.py:891: in read
+    self._content = b"".join(self.iter_bytes())
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+../../venv/lib/python3.12/site-packages/httpx2/_models.py:907: in iter_bytes
+    for raw_bytes in self.iter_raw():
+../../venv/lib/python3.12/site-packages/httpx2/_models.py:962: in iter_raw
+    for raw_stream_bytes in self.stream:
+../../venv/lib/python3.12/site-packages/httpx2/_client.py:138: in __iter__
+    yield from self._stream
+../../venv/lib/python3.12/site-packages/starlette/testclient.py:384: in iter_body
+    exit_stack.close()
+/usr/lib/python3.12/contextlib.py:618: in close
+    self.__exit__(None, None, None)
+/usr/lib/python3.12/contextlib.py:610: in __exit__
+    raise exc_details[1]
+/usr/lib/python3.12/contextlib.py:595: in __exit__
+    if cb(*exc_details):
+       ^^^^^^^^^^^^^^^^
+../../venv/lib/python3.12/site-packages/starlette/testclient.py:399: in close_app
+    raise exception
+../../venv/lib/python3.12/site-packages/anyio/from_thread.py:272: in _call_func
+    retval = await retval_or_awaitable
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+../../venv/lib/python3.12/site-packages/starlette/testclient.py:366: in run_app
+    await self.app(scope, receive, send)
+../../venv/lib/python3.12/site-packages/fastapi/applications.py:1224: in __call__
+    await super().__call__(scope, receive, send)
+../../venv/lib/python3.12/site-packages/starlette/applications.py:96: in __call__
+    await self.middleware_stack(scope, receive, send)
+../../venv/lib/python3.12/site-packages/starlette/middleware/errors.py:186: in __call__
+    raise exc
+../../venv/lib/python3.12/site-packages/starlette/middleware/errors.py:164: in __call__
+    await self.app(scope, receive, _send)
+../../venv/lib/python3.12/site-packages/fastapi/telemetry/_asgi.py:164: in __call__
+    await self.app(scope, receive, send)
+../../venv/lib/python3.12/site-packages/fastapi/_body_limit.py:80: in __call__
+    await self.app(scope, receive, send)
+../../venv/lib/python3.12/site-packages/starlette/middleware/exceptions.py:63: in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+../../venv/lib/python3.12/site-packages/starlette/_exception_handler.py:53: in wrapped_app
+    raise exc
+../../venv/lib/python3.12/site-packages/starlette/_exception_handler.py:42: in wrapped_app
+    await app(scope, receive, sender)
+../../venv/lib/python3.12/site-packages/fastapi/middleware/asyncexitstack.py:18: in __call__
+    await self.app(scope, receive, send)
+../../venv/lib/python3.12/site-packages/starlette/routing.py:683: in __call__
+    await self.middleware_stack(scope, receive, send)
+../../venv/lib/python3.12/site-packages/fastapi/routing.py:2930: in app
+    await route.handle(scope, receive, send)
+../../venv/lib/python3.12/site-packages/fastapi/routing.py:1376: in handle
+    await super().handle(scope, receive, send)
+../../venv/lib/python3.12/site-packages/starlette/routing.py:289: in handle
+    await self.app(scope, receive, send)
+../../venv/lib/python3.12/site-packages/fastapi/routing.py:176: in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+../../venv/lib/python3.12/site-packages/starlette/_exception_handler.py:53: in wrapped_app
+    raise exc
+../../venv/lib/python3.12/site-packages/starlette/_exception_handler.py:42: in wrapped_app
+    await app(scope, receive, sender)
+../../venv/lib/python3.12/site-packages/fastapi/routing.py:162: in app
+    response = await f(request)
+               ^^^^^^^^^^^^^^^^
+../../venv/lib/python3.12/site-packages/fastapi/routing.py:763: in app
+    raw_response = await run_endpoint_function(
+../../venv/lib/python3.12/site-packages/fastapi/routing.py:384: in run_endpoint_function
+    return await run_in_threadpool(
+../../venv/lib/python3.12/site-packages/starlette/concurrency.py:34: in run_in_threadpool
+    return await anyio.to_thread.run_sync(func)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+../../venv/lib/python3.12/site-packages/anyio/to_thread.py:65: in run_sync
+    return await get_async_backend().run_sync_in_worker_thread(
+../../venv/lib/python3.12/site-packages/anyio/_backends/_asyncio.py:2779: in run_sync_in_worker_thread
+    return await future
+           ^^^^^^^^^^^^
+../../venv/lib/python3.12/site-packages/anyio/_backends/_asyncio.py:1124: in run
+    result = context.run(func, *args)
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+../../venv/lib/python3.12/site-packages/fastapi/telemetry/_api.py:251: in _run_sync_endpoint
+    return function(**arguments)
+           ^^^^^^^^^^^^^^^^^^^^^
+nameplate_system/service.py:29: in health
+    "vlm_enabled": cfg.extraction.vlm_enabled, "records": store.count()}
+                                                          ^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <nameplate_system.store.Store object at 0x71626bf8cad0>
+
+    def count(self):
+>       return self._conn.execute("SELECT COUNT(*) FROM extractions").fetchone()[0]
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       sqlite3.ProgrammingError: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 124667572682880 and this is thread id 124667511269056.
+
+nameplate_system/store.py:28: ProgrammingError
+----------------------------- Captured stdout call -----------------------------
+{"ts": "2026-12-07T09:33:44", "level": "INFO", "logger": "httpx2", "request_id": "-", "msg": "HTTP Request: GET http://testserver/health \"HTTP/1.1 500 Internal Server Error\""}
+_______________________ test_extract_nameplate_ocr_only ________________________
+
+tmp_path = PosixPath('/tmp/pytest-of-root/pytest-1/test_extract_nameplate_ocr_onl0')
+
+    def test_extract_nameplate_ocr_only(tmp_path):
+        img = (ASSETS / "nameplate_DEV-001.png").read_bytes()
+>       r = _client(tmp_path).post("/extract", files={"file": ("nameplate_DEV-001.png", img, "image/png")})
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_api.py:28: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+../../venv/lib/python3.12/site-packages/httpx2/_client.py:1204: in post
+    return self.request(
+../../venv/lib/python3.12/site-packages/starlette/testclient.py:518: in request
+    return super().request(
+../../venv/lib/python3.12/site-packages/httpx2/_client.py:794: in request
+    return self.send(request, auth=auth, follow_redirects=follow_redirects)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+../../venv/lib/python3.12/site-packages/httpx2/_client.py:991: in send
+    raise exc
+../../venv/lib/python3.12/site-packages/httpx2/_client.py:985: in send
+    response.read()
+../../venv/lib/python3.12/site-packages/httpx2/_models.py:891: in read
+    self._content = b"".join(self.iter_bytes())
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+../../venv/lib/python3.12/site-packages/httpx2/_models.py:907: in iter_bytes
+    for raw_bytes in self.iter_raw():
+../../venv/lib/python3.12/site-packages/httpx2/_models.py:962: in iter_raw
+    for raw_stream_bytes in self.stream:
+../../venv/lib/python3.12/site-packages/httpx2/_client.py:138: in __iter__
+    yield from self._stream
+../../venv/lib/python3.12/site-packages/starlette/testclient.py:384: in iter_body
+    exit_stack.close()
+/usr/lib/python3.12/contextlib.py:618: in close
+    self.__exit__(None, None, None)
+/usr/lib/python3.12/contextlib.py:610: in __exit__
+    raise exc_details[1]
+/usr/lib/python3.12/contextlib.py:595: in __exit__
+    if cb(*exc_details):
+       ^^^^^^^^^^^^^^^^
+../../venv/lib/python3.12/site-packages/starlette/testclient.py:399: in close_app
+    raise exception
+../../venv/lib/python3.12/site-packages/anyio/from_thread.py:272: in _call_func
+    retval = await retval_or_awaitable
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+../../venv/lib/python3.12/site-packages/starlette/testclient.py:366: in run_app
+    await self.app(scope, receive, send)
+../../venv/lib/python3.12/site-packages/fastapi/applications.py:1224: in __call__
+    await super().__call__(scope, receive, send)
+../../venv/lib/python3.12/site-packages/starlette/applications.py:96: in __call__
+    await self.middleware_stack(scope, receive, send)
+../../venv/lib/python3.12/site-packages/starlette/middleware/errors.py:186: in __call__
+    raise exc
+../../venv/lib/python3.12/site-packages/starlette/middleware/errors.py:164: in __call__
+    await self.app(scope, receive, _send)
+../../venv/lib/python3.12/site-packages/fastapi/telemetry/_asgi.py:164: in __call__
+    await self.app(scope, receive, send)
+../../venv/lib/python3.12/site-packages/fastapi/_body_limit.py:80: in __call__
+    await self.app(scope, receive, send)
+../../venv/lib/python3.12/site-packages/starlette/middleware/exceptions.py:63: in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+../../venv/lib/python3.12/site-packages/starlette/_exception_handler.py:53: in wrapped_app
+    raise exc
+../../venv/lib/python3.12/site-packages/starlette/_exception_handler.py:42: in wrapped_app
+    await app(scope, receive, sender)
+../../venv/lib/python3.12/site-packages/fastapi/middleware/asyncexitstack.py:18: in __call__
+    await self.app(scope, receive, send)
+../../venv/lib/python3.12/site-packages/starlette/routing.py:683: in __call__
+    await self.middleware_stack(scope, receive, send)
+../../venv/lib/python3.12/site-packages/fastapi/routing.py:2930: in app
+    await route.handle(scope, receive, send)
+../../venv/lib/python3.12/site-packages/fastapi/routing.py:1376: in handle
+    await super().handle(scope, receive, send)
+../../venv/lib/python3.12/site-packages/starlette/routing.py:289: in handle
+    await self.app(scope, receive, send)
+../../venv/lib/python3.12/site-packages/fastapi/routing.py:176: in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+../../venv/lib/python3.12/site-packages/starlette/_exception_handler.py:53: in wrapped_app
+    raise exc
+../../venv/lib/python3.12/site-packages/starlette/_exception_handler.py:42: in wrapped_app
+    await app(scope, receive, sender)
+../../venv/lib/python3.12/site-packages/fastapi/routing.py:162: in app
+    response = await f(request)
+               ^^^^^^^^^^^^^^^^
+../../venv/lib/python3.12/site-packages/fastapi/routing.py:763: in app
+    raw_response = await run_endpoint_function(
+../../venv/lib/python3.12/site-packages/fastapi/routing.py:382: in run_endpoint_function
+    return await dependant.call(**values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+nameplate_system/service.py:56: in extract
+    record_id = store.save(file.filename or "upload", record)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <nameplate_system.store.Store object at 0x71626b7feea0>
+image_name = 'nameplate_DEV-001.png'
+record = {'fields': {'model': 'CPX-4500', 'serial': 'SN2024-0871', 'voltage': '380V', 'power': '45kW'}, 'agreement': {'model': ...wer': False}, 'format_valid': {'model': True, 'serial': True, 'voltage': True, 'power': True}, 'agreed_fields': 0, ...}
+
+    def save(self, image_name, record):
+>       cur = self._conn.execute(
+            "INSERT INTO extractions (image_name, fields_json, status, needs_review) "
+            "VALUES (?, ?, ?, ?)",
+            (image_name, json.dumps(record["fields"], ensure_ascii=False),
+             record["status"], int(record["needs_review"])))
+E       sqlite3.ProgrammingError: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 124667572682880 and this is thread id 124667519661760.
+
+nameplate_system/store.py:19: ProgrammingError
+----------------------------- Captured stdout call -----------------------------
+ReduceMeanCheckIfOneDNNSupport
+ReduceMeanCheckIfOneDNNSupport
+ReduceMeanCheckIfOneDNNSupport
+ReduceMeanCheckIfOneDNNSupport
+ReduceMeanCheckIfOneDNNSupport
+ReduceMeanCheckIfOneDNNSupport
+ReduceMeanCheckIfOneDNNSupport
+ReduceMeanCheckIfOneDNNSupport
+ReduceMeanCheckIfOneDNNSupport
+ReduceMeanCheckIfOneDNNSupport
+ReduceMeanCheckIfOneDNNSupport
+{"ts": "2026-12-07T09:33:57", "level": "INFO", "logger": "httpx2", "request_id": "-", "msg": "HTTP Request: POST http://testserver/extract \"HTTP/1.1 500 Internal Server Error\""}
+----------------------------- Captured stderr call -----------------------------
+[32mCreating model: ('PP-LCNet_x1_0_doc_ori', None, None)[0m
+[32mModel files already exist. Using cached files. To redownload, please delete the directory manually: `/root/.paddlex/official_models/PP-LCNet_x1_0_doc_ori`.[0m
+[32mCreating model: ('UVDoc', None, None)[0m
+[32mModel files already exist. Using cached files. To redownload, please delete the directory manually: `/root/.paddlex/official_models/UVDoc`.[0m
+[32mCreating model: ('PP-LCNet_x1_0_textline_ori', None, None)[0m
+[32mModel files already exist. Using cached files. To redownload, please delete the directory manually: `/root/.paddlex/official_models/PP-LCNet_x1_0_textline_ori`.[0m
+[32mCreating model: ('PP-OCRv6_medium_det', None, None)[0m
+[32mModel files already exist. Using cached files. To redownload, please delete the directory manually: `/root/.paddlex/official_models/PP-OCRv6_medium_det`.[0m
+[32mCreating model: ('PP-OCRv6_medium_rec', None, None)[0m
+[32mModel files already exist. Using cached files. To redownload, please delete the directory manually: `/root/.paddlex/official_models/PP-OCRv6_medium_rec`.[0m
+=============================== warnings summary ===============================
+tests/test_api.py::test_extract_nameplate_ocr_only
+  /root/multimodal-book/venv/lib/python3.12/site-packages/paddle/utils/cpp_extension/extension_utils.py:718: UserWarning: No ccache found. Please be aware that recompiling all source files may be required. You can download and install ccache from: https://github.com/ccache/ccache/blob/master/doc/INSTALL.md
+    warnings.warn(warning_message)
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ============================
+FAILED tests/test_api.py::test_health - sqlite3.ProgrammingError: SQLite obje...
+FAILED tests/test_api.py::test_extract_nameplate_ocr_only - sqlite3.Programmi...
+2 failed, 6 passed, 1 warning in 13.11s
