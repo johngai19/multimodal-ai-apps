@@ -1,0 +1,26 @@
+# Multi-point inspection system configuration.
+service:
+  name: inspection-system
+  host: 0.0.0.0
+  port: 8071
+  log_level: INFO
+points:
+  - id: POINT-A
+    device_image: nameplate_DEV-001.png
+    voice_note: speech_en_0.wav
+  - id: POINT-B
+    device_image: nameplate_DEV-002.png
+    voice_note: speech_en_1.wav
+  - id: POINT-C
+    device_image: nameplate_DEV-003.png
+    voice_note: speech_en_2.wav
+asr:
+  # Transcription runs through the fleet gateway (model `whisper`);
+  # the local faster-whisper cache was cleared (2026-12-07 emergency order).
+  route: fleet-gateway
+  model: whisper
+  initial_prompt: 'CPX-4500 AC-220T CTF-880 bearing coupling vibration leakage'
+storage:
+  sqlite_path: ./data/inspections.db
+report:
+  output_dir: ./reports
