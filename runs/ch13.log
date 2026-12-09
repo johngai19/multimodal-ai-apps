@@ -1,0 +1,54 @@
+{
+  "whisper": [
+    {
+      "compute_type": "int8",
+      "load_s": 6.66,
+      "rows": [
+        {
+          "file": "speech_en_0.wav",
+          "seconds": 2.36,
+          "text": "Pump CPX 4500 inspection complete. Bearing temperature is normal, no leakage found."
+        },
+        {
+          "file": "speech_zh_0.wav",
+          "seconds": 2.41,
+          "text": "锅炉及水泵检查完成,压力正常无泄漏。"
+        }
+      ]
+    },
+    {
+      "compute_type": "float16",
+      "load_s": 3.99,
+      "rows": [
+        {
+          "file": "speech_en_0.wav",
+          "seconds": 2.29,
+          "text": "Pump CPX 4500 inspection complete. Bearing temperature is normal, no leakage found."
+        },
+        {
+          "file": "speech_zh_0.wav",
+          "seconds": 2.27,
+          "text": "锅炉及水泵检查完成,压力正常无泄漏。"
+        }
+      ]
+    }
+  ],
+  "vlm": [
+    {
+      "quant": "4bit",
+      "load_s": 15.7,
+      "answer_s": 2.69,
+      "peak_gpu_gb": 3.27,
+      "answer": "Model: CPX-4500  \nSerial No: SN2024-0871"
+    },
+    {
+      "quant": "none",
+      "load_s": 9.2,
+      "answer_s": 1.78,
+      "peak_gpu_gb": 9.03,
+      "answer": "Model: CPX-4500\nSerial No: SN2024-0871"
+    }
+  ]
+}
+[saved] /root/multimodal-book/code/runs/results/ch13-quant_compare.json
+ch13 done
