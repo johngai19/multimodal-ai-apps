@@ -1,0 +1,258 @@
+{
+  "images": [
+    {
+      "id": 1,
+      "file_name": "panel_1.png",
+      "width": 900,
+      "height": 480
+    },
+    {
+      "id": 2,
+      "file_name": "panel_2.png",
+      "width": 900,
+      "height": 480
+    },
+    {
+      "id": 3,
+      "file_name": "panel_3.png",
+      "width": 900,
+      "height": 480
+    }
+  ],
+  "annotations": [
+    {
+      "id": 1,
+      "image_id": 1,
+      "category_id": 1,
+      "bbox": [
+        72,
+        62,
+        110,
+        110
+      ],
+      "area": 12100,
+      "iscrowd": 0
+    },
+    {
+      "id": 2,
+      "image_id": 1,
+      "category_id": 2,
+      "bbox": [
+        269,
+        83,
+        90,
+        90
+      ],
+      "area": 8100,
+      "iscrowd": 0
+    },
+    {
+      "id": 3,
+      "image_id": 1,
+      "category_id": 3,
+      "bbox": [
+        46,
+        298,
+        500,
+        40
+      ],
+      "area": 20000,
+      "iscrowd": 0
+    },
+    {
+      "id": 4,
+      "image_id": 1,
+      "category_id": 4,
+      "bbox": [
+        635,
+        246,
+        200,
+        140
+      ],
+      "area": 28000,
+      "iscrowd": 0
+    },
+    {
+      "id": 5,
+      "image_id": 1,
+      "category_id": 5,
+      "bbox": [
+        700,
+        62,
+        60,
+        60
+      ],
+      "area": 3600,
+      "iscrowd": 0
+    },
+    {
+      "id": 6,
+      "image_id": 1,
+      "category_id": 6,
+      "bbox": [
+        434,
+        89,
+        70,
+        110
+      ],
+      "area": 7700,
+      "iscrowd": 0
+    },
+    {
+      "id": 7,
+      "image_id": 2,
+      "category_id": 1,
+      "bbox": [
+        49,
+        68,
+        110,
+        110
+      ],
+      "area": 12100,
+      "iscrowd": 0
+    },
+    {
+      "id": 8,
+      "image_id": 2,
+      "category_id": 2,
+      "bbox": [
+        272,
+        72,
+        90,
+        90
+      ],
+      "area": 8100,
+      "iscrowd": 0
+    },
+    {
+      "id": 9,
+      "image_id": 2,
+      "category_id": 3,
+      "bbox": [
+        53,
+        293,
+        500,
+        40
+      ],
+      "area": 20000,
+      "iscrowd": 0
+    },
+    {
+      "id": 10,
+      "image_id": 2,
+      "category_id": 4,
+      "bbox": [
+        620,
+        244,
+        200,
+        140
+      ],
+      "area": 28000,
+      "iscrowd": 0
+    },
+    {
+      "id": 11,
+      "image_id": 2,
+      "category_id": 5,
+      "bbox": [
+        700,
+        70,
+        60,
+        60
+      ],
+      "area": 3600,
+      "iscrowd": 0
+    },
+    {
+      "id": 12,
+      "image_id": 3,
+      "category_id": 1,
+      "bbox": [
+        75,
+        51,
+        110,
+        110
+      ],
+      "area": 12100,
+      "iscrowd": 0
+    },
+    {
+      "id": 13,
+      "image_id": 3,
+      "category_id": 3,
+      "bbox": [
+        47,
+        292,
+        500,
+        40
+      ],
+      "area": 20000,
+      "iscrowd": 0
+    },
+    {
+      "id": 14,
+      "image_id": 3,
+      "category_id": 4,
+      "bbox": [
+        616,
+        235,
+        200,
+        140
+      ],
+      "area": 28000,
+      "iscrowd": 0
+    },
+    {
+      "id": 15,
+      "image_id": 3,
+      "category_id": 5,
+      "bbox": [
+        708,
+        59,
+        60,
+        60
+      ],
+      "area": 3600,
+      "iscrowd": 0
+    },
+    {
+      "id": 16,
+      "image_id": 3,
+      "category_id": 6,
+      "bbox": [
+        413,
+        99,
+        70,
+        110
+      ],
+      "area": 7700,
+      "iscrowd": 0
+    }
+  ],
+  "categories": [
+    {
+      "id": 1,
+      "name": "gauge"
+    },
+    {
+      "id": 2,
+      "name": "valve"
+    },
+    {
+      "id": 3,
+      "name": "pipe"
+    },
+    {
+      "id": 4,
+      "name": "motor"
+    },
+    {
+      "id": 5,
+      "name": "warning_light"
+    },
+    {
+      "id": 6,
+      "name": "switch"
+    }
+  ]
+}
