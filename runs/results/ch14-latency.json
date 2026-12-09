@@ -1,0 +1,8 @@
+{
+  "image_decode": 0.016,
+  "clip_embed_image": 6.658,
+  "ocr_full_image": 16.906,
+  "asr_incl_load": 6.409,
+  "vlm_incl_load_first_call": 20.665,
+  "total_measured_s": 50.654
+}
