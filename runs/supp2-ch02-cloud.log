@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "/root/multimodal-book/code/ch02/cloud_compare_openrouter.py", line 45, in <module>
+    main()
+  File "/root/multimodal-book/code/ch02/cloud_compare_openrouter.py", line 37, in main
+    ans = ask_cloud(img, 'Read the nameplate and output ONLY a JSON object with keys '
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/multimodal-book/code/ch02/cloud_compare_openrouter.py", line 25, in ask_cloud
+    r.raise_for_status()
+  File "/root/multimodal-book/venv/lib/python3.12/site-packages/requests/models.py", line 1167, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://openrouter.ai/api/v1/chat/completions
