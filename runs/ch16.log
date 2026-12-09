@@ -1,0 +1,65 @@
+/root/multimodal-book/venv/lib/python3.12/site-packages/paddle/utils/cpp_extension/extension_utils.py:718: UserWarning: No ccache found. Please be aware that recompiling all source files may be required. You can download and install ccache from: https://github.com/ccache/ccache/blob/master/doc/INSTALL.md
+  warnings.warn(warning_message)
+[32mCreating model: ('PP-LCNet_x1_0_doc_ori', None, None)[0m
+[32mModel files already exist. Using cached files. To redownload, please delete the directory manually: `/root/.paddlex/official_models/PP-LCNet_x1_0_doc_ori`.[0m
+[32mCreating model: ('UVDoc', None, None)[0m
+[32mModel files already exist. Using cached files. To redownload, please delete the directory manually: `/root/.paddlex/official_models/UVDoc`.[0m
+[32mCreating model: ('PP-LCNet_x1_0_textline_ori', None, None)[0m
+[32mModel files already exist. Using cached files. To redownload, please delete the directory manually: `/root/.paddlex/official_models/PP-LCNet_x1_0_textline_ori`.[0m
+[32mCreating model: ('PP-OCRv6_medium_det', None, None)[0m
+[32mModel files already exist. Using cached files. To redownload, please delete the directory manually: `/root/.paddlex/official_models/PP-OCRv6_medium_det`.[0m
+[32mCreating model: ('PP-OCRv6_medium_rec', None, None)[0m
+[32mModel files already exist. Using cached files. To redownload, please delete the directory manually: `/root/.paddlex/official_models/PP-OCRv6_medium_rec`.[0m
+ReduceMeanCheckIfOneDNNSupport
+ReduceMeanCheckIfOneDNNSupport
+ReduceMeanCheckIfOneDNNSupport
+ReduceMeanCheckIfOneDNNSupport
+ReduceMeanCheckIfOneDNNSupport
+ReduceMeanCheckIfOneDNNSupport
+ReduceMeanCheckIfOneDNNSupport
+ReduceMeanCheckIfOneDNNSupport
+ReduceMeanCheckIfOneDNNSupport
+ReduceMeanCheckIfOneDNNSupport
+ReduceMeanCheckIfOneDNNSupport
+Loading weights:   0%|          | 0/713 [00:00<?, ?it/s]Loading weights:   0%|          | 1/713 [00:01<12:39,  1.07s/it]Loading weights:   0%|          | 3/713 [00:01<05:09,  2.30it/s]Loading weights:   1%|          | 5/713 [00:01<02:51,  4.12it/s]Loading weights:   2%|▏         | 14/713 [00:01<00:48, 14.45it/s]Loading weights:   2%|▏         | 17/713 [00:01<00:48, 14.37it/s]Loading weights:   3%|▎         | 23/713 [00:02<00:32, 21.27it/s]Loading weights:   4%|▍         | 27/713 [00:02<00:43, 15.94it/s]Loading weights:   5%|▍         | 33/713 [00:02<00:30, 22.10it/s]Loading weights:   5%|▌         | 37/713 [00:02<00:32, 20.59it/s]Loading weights:   6%|▌         | 41/713 [00:03<00:32, 20.84it/s]Loading weights:   6%|▌         | 44/713 [00:03<00:32, 20.42it/s]Loading weights:   7%|▋         | 47/713 [00:03<00:30, 21.64it/s]Loading weights:   7%|▋         | 50/713 [00:03<00:32, 20.12it/s]Loading weights:   8%|▊         | 55/713 [00:03<00:26, 24.95it/s]Loading weights:   8%|▊         | 58/713 [00:03<00:35, 18.66it/s]Loading weights:   9%|▊         | 61/713 [00:04<00:37, 17.39it/s]Loading weights:   9%|▉         | 66/713 [00:04<00:29, 22.30it/s]Loading weights:  10%|▉         | 70/713 [00:04<00:30, 21.24it/s]Loading weights:  10%|█         | 73/713 [00:04<00:38, 16.68it/s]Loading weights:  11%|█         | 76/713 [00:04<00:34, 18.51it/s]Loading weights:  11%|█         | 80/713 [00:05<00:37, 16.91it/s]Loading weights:  12%|█▏        | 82/713 [00:05<00:53, 11.73it/s]Loading weights:  12%|█▏        | 88/713 [00:05<00:35, 17.74it/s]Loading weights:  13%|█▎        | 91/713 [00:05<00:33, 18.44it/s]Loading weights:  13%|█▎        | 94/713 [00:06<00:39, 15.68it/s]Loading weights:  14%|█▍        | 99/713 [00:06<00:30, 19.84it/s]Loading weights:  14%|█▍        | 102/713 [00:06<00:31, 19.51it/s]Loading weights:  15%|█▍        | 105/713 [00:06<00:37, 16.39it/s]Loading weights:  16%|█▌        | 111/713 [00:06<00:25, 23.37it/s]Loading weights:  16%|█▌        | 114/713 [00:06<00:32, 18.29it/s]Loading weights:  16%|█▋        | 117/713 [00:07<00:32, 18.14it/s]Loading weights:  17%|█▋        | 124/713 [00:07<00:31, 18.45it/s]Loading weights:  18%|█▊        | 127/713 [00:08<00:46, 12.47it/s]Loading weights:  19%|█▉        | 135/713 [00:08<00:31, 18.20it/s]Loading weights:  19%|█▉        | 138/713 [00:08<00:30, 19.11it/s]Loading weights:  20%|██        | 144/713 [00:08<00:23, 24.58it/s]Loading weights:  21%|██        | 148/713 [00:08<00:29, 19.40it/s]Loading weights:  22%|██▏       | 155/713 [00:08<00:20, 26.71it/s]Loading weights:  22%|██▏       | 159/713 [00:09<00:24, 22.64it/s]Loading weights:  23%|██▎       | 166/713 [00:09<00:18, 30.18it/s]Loading weights:  24%|██▍       | 171/713 [00:09<00:23, 22.62it/s]Loading weights:  25%|██▍       | 176/713 [00:09<00:21, 25.25it/s]Loading weights:  25%|██▌       | 180/713 [00:10<00:28, 18.87it/s]Loading weights:  26%|██▌       | 183/713 [00:10<00:27, 19.23it/s]Loading weights:  26%|██▌       | 186/713 [00:10<00:25, 20.92it/s]Loading weights:  27%|██▋       | 190/713 [00:10<00:24, 20.92it/s]Loading weights:  27%|██▋       | 193/713 [00:10<00:30, 17.22it/s]Loading weights:  28%|██▊       | 198/713 [00:11<00:24, 20.92it/s]Loading weights:  28%|██▊       | 201/713 [00:11<00:23, 21.68it/s]Loading weights:  29%|██▊       | 204/713 [00:11<00:25, 20.03it/s]Loading weights:  30%|██▉       | 212/713 [00:11<00:20, 24.51it/s]Loading weights:  30%|███       | 215/713 [00:11<00:24, 20.21it/s]Loading weights:  31%|███       | 220/713 [00:12<00:22, 21.70it/s]Loading weights:  31%|███▏      | 223/713 [00:12<00:25, 19.15it/s]Loading weights:  32%|███▏      | 225/713 [00:12<00:31, 15.61it/s]Loading weights:  32%|███▏      | 231/713 [00:12<00:21, 22.18it/s]Loading weights:  33%|███▎      | 234/713 [00:12<00:20, 23.45it/s]Loading weights:  33%|███▎      | 237/713 [00:12<00:20, 23.26it/s]Loading weights:  34%|███▎      | 240/713 [00:12<00:19, 24.70it/s]Loading weights:  34%|███▍      | 243/713 [00:13<00:19, 23.91it/s]Loading weights:  35%|███▍      | 246/713 [00:13<00:19, 23.47it/s]Loading weights:  35%|███▌      | 253/713 [00:13<00:13, 34.38it/s]Loading weights:  36%|███▌      | 257/713 [00:13<00:15, 29.51it/s]Loading weights:  37%|███▋      | 261/713 [00:13<00:15, 30.04it/s]Loading weights:  37%|███▋      | 267/713 [00:13<00:15, 29.53it/s]Loading weights:  38%|███▊      | 271/713 [00:13<00:15, 28.75it/s]Loading weights:  39%|███▉      | 278/713 [00:14<00:11, 36.90it/s]Loading weights:  40%|███▉      | 283/713 [00:14<00:10, 39.41it/s]Loading weights:  41%|████      | 289/713 [00:14<00:13, 31.39it/s]Loading weights:  41%|████      | 293/713 [00:14<00:14, 29.69it/s]Loading weights:  42%|████▏     | 297/713 [00:14<00:17, 23.83it/s]Loading weights:  42%|████▏     | 301/713 [00:15<00:17, 23.68it/s]Loading weights:  43%|████▎     | 306/713 [00:15<00:14, 28.44it/s]Loading weights:  44%|████▎     | 311/713 [00:15<00:12, 31.88it/s]Loading weights:  44%|████▍     | 315/713 [00:15<00:13, 28.57it/s]Loading weights:  45%|████▌     | 322/713 [00:15<00:11, 34.51it/s]Loading weights:  46%|████▌     | 326/713 [00:15<00:12, 30.51it/s]Loading weights:  46%|████▋     | 330/713 [00:15<00:13, 27.80it/s]Loading weights:  47%|████▋     | 334/713 [00:16<00:13, 29.13it/s]Loading weights:  47%|████▋     | 338/713 [00:16<00:13, 26.80it/s]Loading weights:  48%|████▊     | 344/713 [00:16<00:11, 31.31it/s]Loading weights:  49%|████▉     | 348/713 [00:16<00:12, 28.69it/s]Loading weights:  49%|████▉     | 352/713 [00:16<00:14, 24.44it/s]Loading weights:  50%|████▉     | 355/713 [00:17<00:20, 17.80it/s]Loading weights:  50%|█████     | 358/713 [00:17<00:20, 17.47it/s]Loading weights:  51%|█████▏    | 366/713 [00:17<00:13, 26.14it/s]Loading weights:  52%|█████▏    | 370/713 [00:17<00:11, 28.61it/s]Loading weights:  53%|█████▎    | 377/713 [00:17<00:10, 32.10it/s]Loading weights:  53%|█████▎    | 381/713 [00:18<00:14, 23.11it/s]Loading weights:  54%|█████▍    | 385/713 [00:18<00:13, 24.57it/s]Loading weights:  54%|█████▍    | 388/713 [00:18<00:14, 23.20it/s]Loading weights:  55%|█████▍    | 391/713 [00:18<00:14, 22.83it/s]Loading weights:  58%|█████▊    | 416/713 [00:18<00:04, 68.98it/s]Loading weights:  65%|██████▌   | 466/713 [00:18<00:01, 163.63it/s]Loading weights:  72%|███████▏  | 512/713 [00:18<00:00, 228.76it/s]Loading weights:  76%|███████▌  | 539/713 [00:19<00:00, 181.76it/s]Loading weights:  82%|████████▏ | 584/713 [00:19<00:00, 238.39it/s]Loading weights:  87%|████████▋ | 620/713 [00:19<00:00, 265.23it/s]Loading weights:  93%|█████████▎| 666/713 [00:19<00:00, 310.24it/s]Loading weights:  98%|█████████▊| 701/713 [00:19<00:00, 168.92it/s]Loading weights: 100%|██████████| 713/713 [00:19<00:00, 35.88it/s] 
+Fetching 8 files:   0%|          | 0/8 [00:00<?, ?it/s]Fetching 8 files: 100%|██████████| 8/8 [00:00<00:00, 2783.45it/s]
+Fetching 7 files:   0%|          | 0/7 [00:00<?, ?it/s]Fetching 7 files: 100%|██████████| 7/7 [00:00<00:00, 2758.89it/s]
+Fetching 21 files:   0%|          | 0/21 [00:00<?, ?it/s]Fetching 21 files: 100%|██████████| 21/21 [00:00<00:00, 3486.81it/s]
+Fetching 8 files:   0%|          | 0/8 [00:00<?, ?it/s]Fetching 8 files: 100%|██████████| 8/8 [00:00<00:00, 2931.54it/s]
+[transformers] Image decoding with `torchvision` is deprecated and will be removed in future versions .Please install `torchcodec>=0.16.0` instead. 
+/root/multimodal-book/venv/lib/python3.12/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+[vlm] loaded Qwen/Qwen3-VL-4B-Instruct quant=4bit in 50.3s, gpu_mem=3.13GB
+{
+  "device": {
+    "model": "AC-220T",
+    "serial": "SN2023-4410",
+    "voltage": "400V",
+    "power": "22kW"
+  },
+  "ocr_fields": {
+    "model": "AC-220T",
+    "serial": "SN2023-4410",
+    "voltage": "400V",
+    "power": "22kW"
+  },
+  "vlm_fields": {
+    "model": "AC-220T",
+    "serial": "SN2023-4410",
+    "voltage": "400V",
+    "power": "22kW"
+  },
+  "field_agreement": {
+    "model": true,
+    "serial": true,
+    "voltage": true,
+    "power": true
+  },
+  "voice_conclusion": "Compressor AC220T has abnormal vibration. Recommend replacing the coupling this week.",
+  "voice_language": "en",
+  "status": "attention",
+  "photo": "nameplate_DEV-002.png",
+  "audio": "speech_en_1.wav"
+}
+[saved] /root/multimodal-book/code/runs/results/ch16-record.json
+ch16 done: report at /root/multimodal-book/code/runs/results/ch16_report
