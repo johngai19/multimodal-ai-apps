@@ -1,0 +1,23 @@
+{
+  "model": "Qwen/Qwen3-VL-4B-Instruct",
+  "results": [
+    {
+      "image": "doc_summary.png",
+      "prompt": "Extract the inspection table as a JSON list. Each item: {\"device\": ..., \"model\": ..., \"status\": ..., \"action\": ...}. Output ONLY JSON.",
+      "answer": "[{\"device\": \"Pump\", \"model\": \"CPX-4500\", \"status\": \"OK\", \"action\": \"None\"}, {\"device\": \"Compressor\", \"model\": \"AC-220T\", \"status\": \"WARN\", \"action\": \"Replace coupl\"}, {\"device\": \"Fan\", \"model\": \"CTF-880\", \"status\": \"OK\", \"action\": \"Adjust belt\"}, {\"device\": \"Press\", \"model\": \"HP-1600\", \"status\": \"OK\", \"action\": \"None\"}]",
+      "seconds": 13.96
+    },
+    {
+      "image": "doc_summary.png",
+      "prompt": "What does the Notes section say about the compressor? Answer in one sentence.",
+      "answer": "The Notes section states that the compressor has vibration above threshold on two consecutive checks and recommends scheduling maintenance before Friday.",
+      "seconds": 1.13
+    },
+    {
+      "image": "ui_console.png",
+      "prompt": "Read this console screenshot and output ONLY a JSON object with keys \"device\", \"status\", \"temp_c\", \"alerts\" (alerts is a list of strings).",
+      "answer": "{\n  \"device\": \"CPX-4500\",\n  \"status\": \"RUNNING\",\n  \"temp_c\": 62,\n  \"alerts\": [\n    \"! AC-220T vibration high\",\n    \"! CTF-880 belt loose\"\n  ]\n}",
+      "seconds": 2.12
+    }
+  ]
+}
