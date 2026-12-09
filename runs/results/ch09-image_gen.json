@@ -1,0 +1,11 @@
+{
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "load_s": 122.1,
+  "t2i_s": 3.2,
+  "i2i_s": 1.8,
+  "peak_gpu_gb": 3.41,
+  "outputs": [
+    "pump_t2i.png",
+    "pump_i2i.png"
+  ]
+}
