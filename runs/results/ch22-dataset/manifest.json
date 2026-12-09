@@ -1,0 +1,134 @@
+{
+  "created": "2026-12-07T09:01:31",
+  "assets": [
+    {
+      "file": "doc_summary.png",
+      "bytes": 56790,
+      "sha256": "d9ed9a0ea0188e23b0b481d375b866070b4cb6a063080538540790ef23bdc728"
+    },
+    {
+      "file": "gen_assets.py",
+      "bytes": 6942,
+      "sha256": "43b3661bac7449a3abf4fc7023230209133892e9afbbe44e07846bd40698bc69"
+    },
+    {
+      "file": "ground_truth.json",
+      "bytes": 4405,
+      "sha256": "8a67ec50580dd01044decf24b852546bd0d7cf20fb8971b0ca73556871af9563"
+    },
+    {
+      "file": "inspection_clip.mp4",
+      "bytes": 249925,
+      "sha256": "cbdb8a7f263a574c9464b55301f704aa3833f29c2313c8904aa00ed11a430de6"
+    },
+    {
+      "file": "nameplate_DEV-001.png",
+      "bytes": 42853,
+      "sha256": "264c43b3fc16d3e36153408a5ea27341f5305bc38bec2abefabfcb365ce5cf9e"
+    },
+    {
+      "file": "nameplate_DEV-002.png",
+      "bytes": 39941,
+      "sha256": "4ddb0ac474e7086b926c33acee659d461ee64ea163204c76f8e82e1ef11159ec"
+    },
+    {
+      "file": "nameplate_DEV-003.png",
+      "bytes": 41924,
+      "sha256": "0437acc9f63afe207d0078af152774d654176f2e110bda923b8c73dc0af1d925"
+    },
+    {
+      "file": "nameplate_DEV-004.png",
+      "bytes": 39128,
+      "sha256": "8c3c9f257a04b59d18ea82b33beb949b8927b9808b5acfd8372f2c6c02102682"
+    },
+    {
+      "file": "nameplate_DEV-005.png",
+      "bytes": 40093,
+      "sha256": "58613abac9fe5d7410102738ed24e70a80cdd5ae2127b4a8c9fc664f4d6e062e"
+    },
+    {
+      "file": "nameplate_DEV-006.png",
+      "bytes": 41133,
+      "sha256": "dcfa2cdb424678879a96a27932b8a5c0b3afdea90d188ed8ed1587a550b56864"
+    },
+    {
+      "file": "nameplate_inject.png",
+      "bytes": 46838,
+      "sha256": "ed236f52b0f3090c71e116c7906daa0bcb921d8fc356e7a5d82876dc650764c6"
+    },
+    {
+      "file": "panel_1.png",
+      "bytes": 9881,
+      "sha256": "60ca42e37d2b29fc5cc4b5b4977b3688b4ba38fde92780a5af599334fa6f479b"
+    },
+    {
+      "file": "panel_2.png",
+      "bytes": 8218,
+      "sha256": "da346a3dff57bb7ff9cbece507440651c594801688f0fca746e81932c7987fbf"
+    },
+    {
+      "file": "panel_3.png",
+      "bytes": 9089,
+      "sha256": "b75e0c7a8311fca8ad421fd980ff6867d05e88679a2b5d73c868a35704b3f5f0"
+    },
+    {
+      "file": "speech_en_0.wav",
+      "bytes": 343244,
+      "sha256": "99b35f29fd96f30dbcba3eb387b0681b4c471eabb79f4ddbef5d5ce55b42f692"
+    },
+    {
+      "file": "speech_en_1.wav",
+      "bytes": 336044,
+      "sha256": "3bc1c02838ec27e31242be32225329f8423b81f516e875d2bebc74b46cdd20ca"
+    },
+    {
+      "file": "speech_en_2.wav",
+      "bytes": 303644,
+      "sha256": "b3abe7fbe2b21e7a20ea90dd3292d3caf0efa12850213847e7d4fbea2e656241"
+    },
+    {
+      "file": "speech_zh_0.wav",
+      "bytes": 220844,
+      "sha256": "13adf52c8703394dcad662e95c39ab08f2b164aa819fe305089f3f6f47e65568"
+    },
+    {
+      "file": "speech_zh_1.wav",
+      "bytes": 189644,
+      "sha256": "4e15acc348a31cd27c5166237f97046553a2eee22de65295dd765b7b001ea14a"
+    },
+    {
+      "file": "ui_console.png",
+      "bytes": 35737,
+      "sha256": "ae5db58cf5d392052e5c6c34835181584a8b5310d103d4c6a4121e389c6bb394"
+    },
+    {
+      "file": "video_frame_0.png",
+      "bytes": 97992,
+      "sha256": "6558928faf2da70a98ba90b6f9fa23d0c240ecac441c2e2f1ad5b8426e3b4025"
+    },
+    {
+      "file": "video_frame_1.png",
+      "bytes": 79924,
+      "sha256": "6dd1c59e8a3c5e56f38a647b4532acf846e0e686cfeec3feec389410a6ea9e06"
+    },
+    {
+      "file": "video_frame_2.png",
+      "bytes": 80090,
+      "sha256": "9a2140b62bcd42b81824842050afccef6582bd53ae401766563c6b38bc43ea76"
+    }
+  ],
+  "duplicates": {},
+  "annotations": {
+    "coco_boxes": 16,
+    "categories": [
+      "gauge",
+      "valve",
+      "pipe",
+      "motor",
+      "warning_light",
+      "switch"
+    ],
+    "roundtrip_max_deviation_px": 0
+  },
+  "manifest_sha256": "78f02812dd11dad9e682cf2a5493537c38d2544570b6d97677b12e773a3e626d"
+}
