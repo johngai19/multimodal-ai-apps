@@ -1,0 +1,20 @@
+{
+  "model": "yolov8n.pt (COCO pretrained)",
+  "results": [
+    {
+      "image": "panel_1.png",
+      "detections": [],
+      "seconds": 1.18
+    },
+    {
+      "image": "panel_2.png",
+      "detections": [],
+      "seconds": 0.01
+    },
+    {
+      "image": "panel_3.png",
+      "detections": [],
+      "seconds": 0.01
+    }
+  ]
+}
