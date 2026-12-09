@@ -1,0 +1,66 @@
+{
+  "model": "gateway whisper (STT)",
+  "route": "fleet-gateway",
+  "averages": {
+    "baseline": 0.0986,
+    "biased": 0.0441,
+    "adapted": 0.0336
+  },
+  "results": [
+    {
+      "file": "speech_en_0.wav",
+      "lang": "en",
+      "reference": "Pump CPX-4500 inspection complete. Bearing temperature is normal, no leakage found.",
+      "baseline": "Pump CPX 4500 inspection complete. Bearing temperature is normal, no leakage found.",
+      "biased": "Pump CPX-4500 inspection complete. Bearing temperature is normal, no leakage found.",
+      "adapted": "Pump CPX-4500 inspection complete. Bearing temperature is normal, no leakage found.",
+      "baseline_err": 0.1818,
+      "biased_err": 0.0,
+      "adapted_err": 0.0
+    },
+    {
+      "file": "speech_en_1.wav",
+      "lang": "en",
+      "reference": "Compressor AC-220T has abnormal vibration. Recommend replacing the coupling this week.",
+      "baseline": "Compressor AC220T has abnormal vibration. Recommend replacing the coupling this week.",
+      "biased": "Compressor AC-220T has abnormal vibration. Recommend replacing the coupling this week.",
+      "adapted": "Compressor AC-220T has abnormal vibration. Recommend replacing the coupling this week.",
+      "baseline_err": 0.0909,
+      "biased_err": 0.0,
+      "adapted_err": 0.0
+    },
+    {
+      "file": "speech_en_2.wav",
+      "lang": "en",
+      "reference": "Cooling tower fan CTF-880 is running normally. Belt tension needs adjustment.",
+      "baseline": "Cooling Tower Fan CTF-880 is running normally. Belt tension needs adjustment.",
+      "biased": "Cooling tower fan CTF-880 is running normally. Belt tension needs adjustment.",
+      "adapted": "Cooling tower fan CTF-880 is running normally. Belt tension needs adjustment.",
+      "baseline_err": 0.0,
+      "biased_err": 0.0,
+      "adapted_err": 0.0
+    },
+    {
+      "file": "speech_zh_0.wav",
+      "lang": "zh",
+      "reference": "锅炉给水泵检查完成，压力正常，无泄漏。",
+      "baseline": "锅炉及水泵检查完成,压力正常无泄漏。",
+      "biased": "锅炉及水泵检查完成,压力正常无泄漏。",
+      "adapted": "锅炉给水泵检查完成,压力正常无泄漏。",
+      "baseline_err": 0.1579,
+      "biased_err": 0.1579,
+      "adapted_err": 0.1053
+    },
+    {
+      "file": "speech_zh_1.wav",
+      "lang": "zh",
+      "reference": "输送带电机有异响，建议更换轴承。",
+      "baseline": "输送带电机有异响,建议更换轴承。",
+      "biased": "输送带电机有异响,建议更换轴承。",
+      "adapted": "输送带电机有异响,建议更换轴承。",
+      "baseline_err": 0.0625,
+      "biased_err": 0.0625,
+      "adapted_err": 0.0625
+    }
+  ]
+}
