@@ -1,0 +1,62 @@
+/root/multimodal-book/venv/lib/python3.12/site-packages/paddle/utils/cpp_extension/extension_utils.py:718: UserWarning: No ccache found. Please be aware that recompiling all source files may be required. You can download and install ccache from: https://github.com/ccache/ccache/blob/master/doc/INSTALL.md
+  warnings.warn(warning_message)
+[32mCreating model: ('PP-LCNet_x1_0_doc_ori', None, None)[0m
+[32mModel files already exist. Using cached files. To redownload, please delete the directory manually: `/root/.paddlex/official_models/PP-LCNet_x1_0_doc_ori`.[0m
+[32mCreating model: ('UVDoc', None, None)[0m
+[32mModel files already exist. Using cached files. To redownload, please delete the directory manually: `/root/.paddlex/official_models/UVDoc`.[0m
+[32mCreating model: ('PP-LCNet_x1_0_textline_ori', None, None)[0m
+[32mModel files already exist. Using cached files. To redownload, please delete the directory manually: `/root/.paddlex/official_models/PP-LCNet_x1_0_textline_ori`.[0m
+[32mCreating model: ('PP-OCRv6_medium_det', None, None)[0m
+[32mModel files already exist. Using cached files. To redownload, please delete the directory manually: `/root/.paddlex/official_models/PP-OCRv6_medium_det`.[0m
+[32mCreating model: ('PP-OCRv6_medium_rec', None, None)[0m
+[32mModel files already exist. Using cached files. To redownload, please delete the directory manually: `/root/.paddlex/official_models/PP-OCRv6_medium_rec`.[0m
+ReduceMeanCheckIfOneDNNSupport
+ReduceMeanCheckIfOneDNNSupport
+ReduceMeanCheckIfOneDNNSupport
+ReduceMeanCheckIfOneDNNSupport
+ReduceMeanCheckIfOneDNNSupport
+ReduceMeanCheckIfOneDNNSupport
+ReduceMeanCheckIfOneDNNSupport
+ReduceMeanCheckIfOneDNNSupport
+ReduceMeanCheckIfOneDNNSupport
+ReduceMeanCheckIfOneDNNSupport
+ReduceMeanCheckIfOneDNNSupport
+{"ts": "2026-12-07T09:36:37", "level": "INFO", "logger": "nameplate_system", "request_id": "2367263a8a93", "msg": "ocr text: CENTRIFUGAL PUMP Model: CPX-4500 Serial No: SN2024-0871 Voltage: 380V Power: 45kW Flow: 120 m3/h Year: 2023 INSPECTION P"}
+[cli] elapsed 12.9s
+{
+  "fields": {
+    "model": "CPX-4500",
+    "serial": "SN2024-0871",
+    "voltage": "380V",
+    "power": "45kW"
+  },
+  "agreement": {
+    "model": true,
+    "serial": true,
+    "voltage": true,
+    "power": true
+  },
+  "format_valid": {
+    "model": true,
+    "serial": true,
+    "voltage": true,
+    "power": true
+  },
+  "agreed_fields": 4,
+  "status": "agreed",
+  "needs_review": false,
+  "ocr_fields": {
+    "model": "CPX-4500",
+    "serial": "SN2024-0871",
+    "voltage": "380V",
+    "power": "45kW"
+  },
+  "vlm_fields": {
+    "model": "CPX-4500",
+    "serial": "SN2024-0871",
+    "voltage": "380V",
+    "power": "45kW"
+  },
+  "route_errors": {},
+  "record_id": 2
+}
