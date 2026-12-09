@@ -1,0 +1,25 @@
+{
+  "model": "ViT-B-32 laion2b_s34b_b79k",
+  "gallery_size": 9,
+  "items": [
+    "panel_1",
+    "panel_2",
+    "panel_3",
+    "nameplate_DEV-001",
+    "nameplate_DEV-002",
+    "nameplate_DEV-003",
+    "nameplate_DEV-004",
+    "nameplate_DEV-005",
+    "nameplate_DEV-006"
+  ],
+  "image_to_text": {
+    "recall@1": 0.7777777777777778,
+    "recall@3": 0.8888888888888888,
+    "recall@5": 1.0
+  },
+  "text_to_image": {
+    "recall@1": 0.7777777777777778,
+    "recall@3": 0.7777777777777778,
+    "recall@5": 0.8888888888888888
+  }
+}
