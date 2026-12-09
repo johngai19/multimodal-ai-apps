@@ -1,0 +1,52 @@
+{
+  "model": "faster-whisper large-v3",
+  "compute_type": "int8",
+  "load_seconds": 5.87,
+  "results": [
+    {
+      "file": "speech_en_0.wav",
+      "lang": "en",
+      "reference": "Pump CPX-4500 inspection complete. Bearing temperature is normal, no leakage found.",
+      "hypothesis_raw": "Pump CPX-4500 inspection complete. Bearing temperature is normal, no leakage found.",
+      "hypothesis_post": "Pump CPX-4500 inspection complete. Bearing temperature is normal, no leakage found.",
+      "audio_seconds": 7.15,
+      "asr_seconds": 0.8
+    },
+    {
+      "file": "speech_en_1.wav",
+      "lang": "en",
+      "reference": "Compressor AC-220T has abnormal vibration. Recommend replacing the coupling this week.",
+      "hypothesis_raw": "Compressor AC-220T has abnormal vibration. Recommend replacing the coupling this week.",
+      "hypothesis_post": "Compressor AC-220T has abnormal vibration. Recommend replacing the coupling this week.",
+      "audio_seconds": 7.0,
+      "asr_seconds": 0.54
+    },
+    {
+      "file": "speech_en_2.wav",
+      "lang": "en",
+      "reference": "Cooling tower fan CTF-880 is running normally. Belt tension needs adjustment.",
+      "hypothesis_raw": "Cooling tower fan CTF-880 is running normally. Belt tension needs adjustment.",
+      "hypothesis_post": "Cooling tower fan CTF-880 is running normally. Belt tension needs adjustment.",
+      "audio_seconds": 6.33,
+      "asr_seconds": 0.53
+    },
+    {
+      "file": "speech_zh_0.wav",
+      "lang": "zh",
+      "reference": "锅炉给水泵检查完成，压力正常，无泄漏。",
+      "hypothesis_raw": "锅炉及水泵检查完成,压力正常无泄漏。",
+      "hypothesis_post": "锅炉及水泵检查完成,压力正常无泄漏。",
+      "audio_seconds": 4.6,
+      "asr_seconds": 0.57
+    },
+    {
+      "file": "speech_zh_1.wav",
+      "lang": "zh",
+      "reference": "输送带电机有异响，建议更换轴承。",
+      "hypothesis_raw": "输送带电机有异响建议更换轴承",
+      "hypothesis_post": "输送带电机有异响建议更换轴承",
+      "audio_seconds": 3.95,
+      "asr_seconds": 0.54
+    }
+  ]
+}
