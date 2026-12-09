@@ -1,0 +1,24 @@
+{
+  "model": "Qwen/Qwen3-VL-4B-Instruct",
+  "video": "inspection_clip.mp4",
+  "total_frames": 90,
+  "fps": 10.0,
+  "sampled_frames": [
+    {
+      "frame": "video_frame_0.png",
+      "description": "This inspection video frame displays a panel overview with labeled components including a gauge, valve, switch, warning light, and motor, with a caption indicating the focus is on \"gauges and valve.\"",
+      "seconds": 36.22
+    },
+    {
+      "frame": "video_frame_1.png",
+      "description": "This inspection video frame displays a pump station with a running motor, a gauge, valve, warning light, and pipe, with the on-screen caption confirming “Pump station: motor running.”",
+      "seconds": 1.4
+    },
+    {
+      "frame": "video_frame_2.png",
+      "description": "This inspection video frame displays a boiler room layout with a gauge, switch, warning light, pipe, and motor, and includes the on-screen caption “Boiler room: warning light on,” indicating an active alert.",
+      "seconds": 1.54
+    }
+  ],
+  "summary": "This inspection video frame displays a panel overview with labeled components including a gauge, valve, switch, warning light, and motor, with a caption indicating the focus is on \"gauges and valve.\" | This inspection video frame displays a pump station with a running motor, a gauge, valve, warning light, and pipe, with the on-screen caption confirming “Pump station: motor running.” | This inspection video frame displays a boiler room layout with a gauge, switch, warning light, pipe, and motor, and includes the on-screen caption “Boiler room: warning light on,” indicating an active alert."
+}
