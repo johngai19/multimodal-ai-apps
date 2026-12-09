@@ -1,0 +1,2 @@
+BLOCKED: models not in local cache: ['Systran/faster-whisper-large-v3', 'hexgrad/Kokoro-82M']; downloading is not permitted in this run. Exiting.
+[saved] /root/multimodal-book/code/runs/results/ch12-voice-loop-voice_qa.json
