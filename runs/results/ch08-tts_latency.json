@@ -1,0 +1,33 @@
+{
+  "engine": "kokoro-82M",
+  "voice": "af_heart",
+  "model_load_s": 2.23,
+  "text_chars": 160,
+  "chunks": [
+    {
+      "t_offset_s": 0.786,
+      "samples": 50400,
+      "audio_s": 2.1
+    },
+    {
+      "t_offset_s": 0.875,
+      "samples": 78600,
+      "audio_s": 3.275
+    },
+    {
+      "t_offset_s": 0.957,
+      "samples": 110400,
+      "audio_s": 4.6
+    },
+    {
+      "t_offset_s": 1.04,
+      "samples": 117600,
+      "audio_s": 4.9
+    }
+  ],
+  "num_chunks": 4,
+  "time_to_first_chunk_s": 0.786,
+  "total_synth_s": 1.04,
+  "audio_duration_s": 14.88,
+  "rtf": 0.07
+}
