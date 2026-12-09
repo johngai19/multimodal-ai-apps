@@ -1,0 +1,46 @@
+{
+  "passed": 8,
+  "total": 8,
+  "checks": [
+    {
+      "check": "core result files present and parseable",
+      "pass": true,
+      "detail": "5 files"
+    },
+    {
+      "check": "VLM field accuracy gate (>= 0.95 on the demo set)",
+      "pass": true,
+      "detail": "accuracy=1.0"
+    },
+    {
+      "check": "OCR character accuracy gate (>= 0.95 on the demo set)",
+      "pass": true,
+      "detail": "accuracy=1.0"
+    },
+    {
+      "check": "batch inference round recorded",
+      "pass": true,
+      "detail": "{'model': 'qwen/qwen3-vl-30b-a3b-instruct', 'route': 'openrouter', 'items': 8, 'schema_success': 8, 'schema_success_rate': 1.0, 'items_needing_retry': 0, 'total_attempts': 8, 'field_accuracy': 1.0, 'total_seconds': 11.7, 'mean_seconds_per_item': 1.47, 'throughput_items_per_min': 40.9}"
+    },
+    {
+      "check": "production case packages importable",
+      "pass": true,
+      "detail": "both packages import"
+    },
+    {
+      "check": "test suites present for both production cases",
+      "pass": true,
+      "detail": "case1=2 case2=1"
+    },
+    {
+      "check": "no credential-shaped strings in the code tree",
+      "pass": true,
+      "detail": "hits=[]"
+    },
+    {
+      "check": "dataset snapshot exists (Chapter 22)",
+      "pass": true,
+      "detail": "snapshots=1"
+    }
+  ]
+}
