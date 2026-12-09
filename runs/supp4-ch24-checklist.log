@@ -1,0 +1,10 @@
+PASS - core result files present and parseable | 5 files
+PASS - VLM field accuracy gate (>= 0.95 on the demo set) | accuracy=1.0
+PASS - OCR character accuracy gate (>= 0.95 on the demo set) | accuracy=1.0
+PASS - batch inference round recorded | {'model': 'qwen/qwen3-vl-30b-a3b-instruct', 'route': 'openrouter', 'items': 8, 'schema_success': 8, 'schema_success_rate
+PASS - production case packages importable | both packages import
+PASS - test suites present for both production cases | case1=2 case2=1
+PASS - no credential-shaped strings in the code tree | hits=[]
+PASS - dataset snapshot exists (Chapter 22) | snapshots=1
+release checklist: 8/8 passed
+[saved] /root/multimodal-book/code/runs/results/ch24-eval-delivery-release_checklist.json
