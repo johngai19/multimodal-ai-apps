@@ -1,0 +1,5 @@
+inventory: 23 files, duplicate groups: 0
+conversion: 16 boxes, round-trip max deviation 0px
+snapshot: {'version': 'v20261207-090131', 'manifest_sha256': '78f02812dd11dad9e682cf2a5493537c38d2544570b6d97677b12e773a3e626d', 'files': 23, 'annotation_boxes': 16}
+[saved] /root/multimodal-book/code/runs/results/ch22-data-mgmt-data_tools.json
+ch22 done
