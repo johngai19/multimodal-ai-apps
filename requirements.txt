@@ -38,7 +38,6 @@ cycler==0.12.1
 cymem==2.0.16
 decorator==5.3.2
 detoxify==0.5.4
-diffusers==0.43.0
 dlinfo==2.0.0
 docopt==0.6.2
 en_core_web_sm @ https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.8.0/en_core_web_sm-3.8.0-py3-none-any.whl#sha256=1932429db727d4bff3deed6b34cfc05df17794f4a52eeb26cf8928f7c1a0fb85
@@ -175,13 +174,13 @@ sympy==1.14.0
 termcolor==3.4.0
 thinc==8.3.14
 tiktoken==0.14.0
-timm==1.0.31
+timm==1.0.32
 tokenizers==0.23.3
 tomlkit==0.15.3
 torch==2.15.0
 torchvision==0.29.2
 tqdm==4.70.1
-transformers==5.26.0
+transformers==5.27.0
 triton==3.9.0
 truststore==0.10.5
 typer==0.29.3
@@ -189,7 +188,7 @@ typing-inspection==0.4.5
 typing_extensions==4.16.0
 tzdata==2026.6
 ujson==6.1.0
-ultralytics==8.4.228
+ultralytics==8.4.231
 ultralytics-platform==0.1.136
 ultralytics-thop==2.2.5
 uritemplate==4.2.0
