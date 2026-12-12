@@ -18,7 +18,6 @@ illustrated inspection report.
 | `ch06/` | 6 | CLIP image–text retrieval, recall@k both directions |
 | `ch07/` | 7 | Kokoro TTS speech assets + faster-whisper ASR + domain post-processing |
 | `ch08/` | 8 | Kokoro streaming TTS latency breakdown |
-| `ch09/` | 9 | diffusers text-to-image + image-to-image |
 | `ch10/` | 10 | Video frame sampling + VLM per-frame description + summary |
 | `ch11/` | 11 | Hosted text-to-video gateway attempt + moviepy editing pipeline |
 | `ch12/` | 12 | Evaluation: OCR char accuracy, ASR CER/WER, retrieval recall, VLM field accuracy |
