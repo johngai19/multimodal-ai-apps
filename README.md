@@ -20,10 +20,10 @@ illustrated inspection report.
 | `ch08/` | 8 | Kokoro streaming TTS latency breakdown |
 | `ch09/` | 9 | diffusers text-to-image + image-to-image |
 | `ch10/` | 10 | Video frame sampling + VLM per-frame description + summary |
-| `ch11/` | 11 | Wan2.1-T2V-1.3B attempt + moviepy editing pipeline |
+| `ch11/` | 11 | Hosted text-to-video gateway attempt + moviepy editing pipeline |
 | `ch12/` | 12 | Evaluation: OCR char accuracy, ASR CER/WER, retrieval recall, VLM field accuracy |
-| `ch13/` | 13 | Quantisation comparison (whisper int8/fp16, VLM 4-bit/bf16) |
-| `ch14/` | 14 | Per-stage latency breakdown of the inspection pipeline |
+| `ch13/` | 13 | Hosted image API client (`image_client.py`): submit / poll / download / SHA-256 verify for text-to-image and instruction edits (Qwen-Image-2.1 via `IMAGE_API_*` env vars); legacy `quant_compare.py` kept for the quantisation chapter |
+| `ch14/` | 14 | Controllable generation (`controllable.py`): local Canny edge extraction + hosted edits steered by `denoise`, batch state edits; legacy `latency_breakdown.py` kept for the latency chapter |
 | `ch15/` | 15 | Safety: image-borne prompt injection, text screening, CLIP zero-shot risk classes |
 | `ch16/` | 16 | Complete system: photo (OCR+VLM) + voice (ASR) → record → illustrated report |
 | `runs/` | — | Run logs (`chNN-*.log`) and result JSON files (`runs/results/`) |
@@ -45,3 +45,10 @@ scripts to the API — no key is ever stored in this repository.
 
 Speech assets are synthesised locally with Kokoro (`ch07/make_speech.py`), so
 the ASR chapter needs no external audio files.
+
+Chapters 13-14 generate images through a hosted API instead of a local
+model: set `IMAGE_API_BASE`, `IMAGE_API_TOKEN`, `IMAGE_API_NODE` and
+optionally `IMAGE_MODEL` (default `Qwen/Qwen-Image-2.1`) in the
+environment - the Colab notebooks `runs-colab/ch13-image-gen.ipynb` and
+`runs-colab/ch14-controllable-gen.ipynb` run on a CPU runtime, and no
+endpoint or token is stored in this repository.
