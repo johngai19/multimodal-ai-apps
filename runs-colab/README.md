@@ -19,8 +19,8 @@
 | ch10-asr-adapt.ipynb | 10 | ASR 领域适配三组对照（基线／偏置／校正） | T4 免费 | 误差逐级下降 |
 | ch11-tts-latency.ipynb | 11 | Kokoro 流式分块延迟测量 | T4 免费 | 4 块，首块约 0.8 秒，RTF 约 0.07 |
 | ch12-voice-loop.ipynb | 12 | 本地 ASR→理解→Kokoro TTS 语音问答闭环 | T4 免费 | 转写全对，回答音频可试听 |
-| ch13-image-gen.ipynb | 13 | diffusers SD1.5 文生图＋图生图 | T4 免费 | 文生图约 3 秒，峰值显存约 3.4GB |
-| ch14-controlnet-canny.ipynb | 14 | SD1.5＋ControlNet-canny 条件生成 | T4 免费 | 边缘图＋构图受控生成图 |
+| ch13-image-gen.ipynb | 13 | Qwen-Image-2.1 托管接口 文生图＋指令编辑 | CPU 运行时 | 产物图＋结果记录 JSON（任务状态与 SHA-256） |
+| ch14-controllable-gen.ipynb | 14 | 基准图＋Canny 边缘提取＋指令编辑批量状态改写 | CPU 运行时 | 基准图、边缘图、状态变体图与逐件记录 |
 | ch15-video-understanding.ipynb | 15 | 合成 9 秒短片→抽帧→VLM 逐帧描述→摘要 | T4 免费 | 抽帧 3 张，描述正确读出字幕与部件 |
 | ch19-quant-compare.ipynb | 19 | Whisper int8/float16＋VLM 4bit/bf16 量化对照 | 见注 | int8/4bit 在 T4 可跑；**bf16 的 VLM 档约 9GB 显存，需 Colab Pro（L4/A100）** |
 | ch20-latency-breakdown.ipynb | 20 | 巡检管线分环节延迟测量 | T4 免费 | 合计约 51 秒（各环节见 notebook 末尾） |
